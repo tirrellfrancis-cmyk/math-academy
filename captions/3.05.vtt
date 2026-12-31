@@ -1,0 +1,137 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.800
+Our focus today is Radians and the unit circle. Track a marker on a wheel of radius one.
+
+00:00:07.400 --> 00:00:11.640
+Which side faces the right angle? Take a moment to picture it.
+
+00:00:21.320 --> 00:00:25.920
+The hypotenuse is the longest side. The other two sides are legs.
+
+00:00:28.320 --> 00:00:32.080
+Radians count how many radius lengths fit along an arc.
+
+00:00:34.480 --> 00:00:38.120
+The unit circle has radius one and center at the origin.
+
+00:00:40.520 --> 00:00:46.800
+Track a marker on a wheel of radius one. Convert 30 degrees to radians and locate the point.
+
+00:00:50.840 --> 00:00:57.840
+A full circumference measures two pi radii. Half a turn is both pi radians and 180 degrees.
+
+00:01:01.080 --> 00:01:08.280
+Multiply degrees by pi over 180. Measure counterclockwise from the positive horizontal axis.
+
+00:01:11.520 --> 00:01:20.160
+With hypotenuse one, cosine gives horizontal position and sine gives height. Signed coordinates extend this to every quadrant.
+
+00:01:23.400 --> 00:01:29.960
+x, y equals cosine theta , sine theta . Trace the parts of the rule back to the picture.
+
+00:01:34.000 --> 00:01:39.840
+Watch how I decide where to begin. Convert 30 degrees to radians and locate the point.
+
+00:01:43.880 --> 00:01:50.480
+Scale by half a turn in radians divided by half a turn in degrees. 30 times pi over 180
+
+00:01:52.880 --> 00:01:57.480
+Reduce the fraction using a common factor. 1 pi over 6 radians
+
+00:01:59.880 --> 00:02:06.800
+Read the horizontal coordinate first. x equals cosine 30 degrees is about 0.87
+
+00:02:09.200 --> 00:02:15.360
+Read the signed vertical coordinate next. y equals sine 30 degrees is about 0.5
+
+00:02:19.400 --> 00:02:27.640
+Square and add the unrounded coordinates. The radius squared is one. The turn is 0.0833 of a revolution.
+
+00:02:30.880 --> 00:02:38.400
+This time, we will share the work. What would you write first? Convert 90 degrees to radians and locate the point.
+
+00:02:52.120 --> 00:02:58.800
+Scale by half a turn in radians divided by half a turn in degrees. 90 times pi over 180
+
+00:03:01.200 --> 00:03:05.400
+Pause here. What changes next, and what stays the same?
+
+00:03:16.680 --> 00:03:21.160
+Reduce the fraction using a common factor. 1 pi over 2 radians
+
+00:03:23.560 --> 00:03:29.200
+Read the horizontal coordinate first. x equals cosine 90 degrees is about 0
+
+00:03:31.600 --> 00:03:37.320
+Read the signed vertical coordinate next. y equals sine 90 degrees is about 1
+
+00:03:41.360 --> 00:03:49.040
+Square and add the unrounded coordinates. The radius squared is one. The turn is 0.25 of a revolution.
+
+00:03:52.280 --> 00:03:55.720
+Is pi radians a full turn? What would you change?
+
+00:04:05.400 --> 00:04:09.000
+Pi is half. Double it for one complete revolution.
+
+00:04:12.240 --> 00:04:21.000
+Try this one independently. Write one operation on each line. Convert 135 degrees to radians and locate the point.
+
+00:04:48.400 --> 00:04:56.000
+Scale by half a turn in radians divided by half a turn in degrees. 135 times pi over 180
+
+00:04:58.400 --> 00:05:02.920
+Reduce the fraction using a common factor. 3 pi over 4 radians
+
+00:05:05.320 --> 00:05:13.760
+Read the horizontal coordinate first. x equals cosine 135 degrees is about minus 0.71
+
+00:05:16.160 --> 00:05:23.640
+Read the signed vertical coordinate next. y equals sine 135 degrees is about 0.71
+
+00:05:27.680 --> 00:05:35.800
+Square and add the unrounded coordinates. The radius squared is one. The turn is 0.375 of a revolution.
+
+00:05:39.040 --> 00:05:47.600
+Here is a fresh example. See if you can explain each step out loud. Convert 210 degrees to radians and locate the point.
+
+00:06:16.640 --> 00:06:23.760
+Scale by half a turn in radians divided by half a turn in degrees. 210 times pi over 180
+
+00:06:26.160 --> 00:06:30.920
+Reduce the fraction using a common factor. 7 pi over 6 radians
+
+00:06:33.320 --> 00:06:41.120
+Read the horizontal coordinate first. x equals cosine 210 degrees is about minus 0.87
+
+00:06:43.520 --> 00:06:50.560
+Read the signed vertical coordinate next. y equals sine 210 degrees is about minus 0.5
+
+00:06:54.600 --> 00:07:02.480
+Square and add the unrounded coordinates. The radius squared is one. The turn is 0.583 of a revolution.
+
+00:07:05.720 --> 00:07:10.520
+Before looking back, say the rule in your own words. When would you use it?
+
+00:07:21.000 --> 00:07:36.600
+x, y equals cosine theta , sine theta . Radians count how many radius lengths fit along an arc. With hypotenuse one, cosine gives horizontal position and sine gives height. Signed coordinates extend this to every quadrant.
+
+00:07:39.840 --> 00:07:49.200
+For this final problem, justify your answer. Include a way to check it. Convert 315 degrees to radians and locate the point.
+
+00:08:25.480 --> 00:08:32.880
+Scale by half a turn in radians divided by half a turn in degrees. 315 times pi over 180
+
+00:08:35.280 --> 00:08:39.920
+Reduce the fraction using a common factor. 7 pi over 4 radians
+
+00:08:42.320 --> 00:08:50.200
+Read the horizontal coordinate first. x equals cosine 315 degrees is about 0.71
+
+00:08:52.600 --> 00:09:00.320
+Read the signed vertical coordinate next. y equals sine 315 degrees is about minus 0.71
+
+00:09:04.360 --> 00:09:12.400
+Square and add the unrounded coordinates. The radius squared is one. The turn is 0.875 of a revolution.
+

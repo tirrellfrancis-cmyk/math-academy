@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mr. Totesau’s Math Academy</title><meta name="description" content="Watch 53 captioned maths lessons, explore worked examples and practise at your own pace."><link rel="stylesheet" href="style.css"></head>
+<body><a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="#home"><span class="mark" aria-hidden="true">π</span><span>Mr. Totesau’s <b>Math Academy</b></span></a>
+<nav aria-label="Main"><a href="#library">Lessons</a><a href="#practice">Practice</a><button id="options" aria-haspopup="dialog">Aa · Reading tools</button></nav></div></header>
+<dialog id="tools" aria-labelledby="tooltitle"><form method="dialog"><div class="bar"><h2 id="tooltitle">Reading tools</h2><button>Close</button></div></form>
+<p>Choose what helps you learn. You can change these at any time.</p>
+<label for="size">Text size</label><select id="size"><option value="100">Standard</option><option value="125">Large</option><option value="150">Extra large</option></select>
+<label><input id="contrast" type="checkbox"> High contrast</label>
+<label><input id="space" type="checkbox"> Extra spacing</label>
+<label><input id="focusmode" type="checkbox"> Focus mode · Hide extra lesson panels</label>
+<label><input id="stepmode" type="checkbox"> Pause after every step</label>
+<label><input id="hold" type="checkbox"> Wait for me before revealing answers</label>
+<p>Text settings apply to the page, step cards and transcripts. Use full screen to enlarge the video.</p>
+<button id="reset">Restore defaults</button></dialog>
+<main id="main" class="wrap" tabindex="-1"></main>
+<footer class="wrap"><p id="privacy">No account needed. Your place and settings stay in this browser. Clear them on a shared device.</p><button id="clear">Clear my progress</button><span role="status" id="notice"></span></footer>
+<script src="course.js"></script><script src="practice.js"></script><script src="site.js"></script></body></html>

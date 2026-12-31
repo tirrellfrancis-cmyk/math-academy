@@ -1,0 +1,161 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.520
+Our focus today is Quadratic formula and discriminant. Check whether a curved path reaches ground level.
+
+00:00:07.680 --> 00:00:11.880
+What does an equals sign promise? Take a moment to picture it.
+
+00:00:18.760 --> 00:00:23.360
+The two sides name the same value. You can check by substitution.
+
+00:00:25.080 --> 00:00:30.920
+Write a times x squared plus b times x plus c equal to zero, with a nonzero.
+
+00:00:32.640 --> 00:00:37.400
+D is b squared minus four a c. Plus or minus asks for both choices.
+
+00:00:39.120 --> 00:00:48.520
+Check whether a curved path reaches ground level. Solve x squared minus 2 times x plus (negative 3) equals 0 over the reals.
+
+00:00:51.400 --> 00:00:58.360
+Multiply by four a and move the constant. Add b squared so the left becomes the square of two a x plus b.
+
+00:01:00.640 --> 00:01:08.080
+Taking square roots gives two a x plus b equal to plus or minus the square root of D. Subtract b and divide by two a.
+
+00:01:10.360 --> 00:01:16.840
+Positive D gives two real roots, zero gives one repeated root and negative D gives none in the reals.
+
+00:01:19.120 --> 00:01:26.200
+x equals minus b plus or minus square root of D over 2 times a. Trace the parts of the rule back to the picture.
+
+00:01:29.080 --> 00:01:37.880
+Watch how I decide where to begin. Solve x squared minus 2 times x plus (negative 3) equals 0 over the reals.
+
+00:01:40.760 --> 00:01:46.640
+Read the coefficients with their signs. a equals 1 b equals minus 2 c equals minus 3
+
+00:01:48.360 --> 00:01:55.400
+Substitute into the discriminant. D equals negative 2 squared minus 4 times 1 times negative 3
+
+00:01:57.120 --> 00:02:03.520
+Simplify before taking the square root. D equals 4 minus negative 12 equals 16
+
+00:02:05.240 --> 00:02:13.120
+Use the opposite of the middle coefficient. x equals the quantity 2 plus or minus square root of 16, divided by 2
+
+00:02:14.840 --> 00:02:20.920
+Evaluate the radical. x equals the quantity 2 plus or minus 4, divided by 2
+
+00:02:22.640 --> 00:02:27.520
+Compute the plus and minus choices separately. x equals 3 or minus 1
+
+00:02:30.400 --> 00:02:37.160
+The parabola has minimum -4. Compare that height with zero to check the number of crossings or touches.
+
+00:02:39.440 --> 00:02:49.360
+This time, we will share the work. What would you write first? Solve x squared minus 2 times x plus (1) equals 0 over the reals.
+
+00:02:59.080 --> 00:03:04.560
+Read the coefficients with their signs. a equals 1 b equals minus 2 c equals 1
+
+00:03:06.280 --> 00:03:10.480
+Pause here. What changes next, and what stays the same?
+
+00:03:18.480 --> 00:03:25.680
+Substitute into the discriminant. D equals negative 2 squared minus 4 times 1 times the quantity 1,
+
+00:03:27.400 --> 00:03:34.080
+Simplify before taking the square root. D equals 4 minus the quantity 4, equals 0
+
+00:03:35.800 --> 00:03:43.400
+Use the opposite of the middle coefficient. x equals the quantity 2 plus or minus square root of 0, divided by 2
+
+00:03:45.120 --> 00:03:51.320
+Evaluate the radical. x equals the quantity 2 plus or minus 0, divided by 2
+
+00:03:53.040 --> 00:03:57.440
+Compute the plus and minus choices separately. x equals 1 or 1
+
+00:04:00.320 --> 00:04:06.840
+The parabola has minimum 0. Compare that height with zero to check the number of crossings or touches.
+
+00:04:09.120 --> 00:04:13.440
+Does the denominator divide only the radical? What would you change?
+
+00:04:20.320 --> 00:04:25.880
+Divide the entire numerator by twice a. Keep negative coefficients in parentheses.
+
+00:04:28.160 --> 00:04:38.400
+Try this one independently. Write one operation on each line. Solve x squared minus 2 times x plus (2) equals 0 over the reals.
+
+00:04:57.880 --> 00:05:03.320
+Read the coefficients with their signs. a equals 1 b equals minus 2 c equals 2
+
+00:05:05.040 --> 00:05:12.280
+Substitute into the discriminant. D equals negative 2 squared minus 4 times 1 times the quantity 2,
+
+00:05:14.000 --> 00:05:20.920
+Simplify before taking the square root. D equals 4 minus the quantity 8, equals minus 4
+
+00:05:22.640 --> 00:05:27.960
+A negative number has no real square root. There are two nonreal complex roots.
+
+00:05:30.840 --> 00:05:37.240
+The parabola has minimum 1. Compare that height with zero to check the number of crossings or touches.
+
+00:05:39.520 --> 00:05:50.120
+Here is a fresh example. See if you can explain each step out loud. Solve x squared minus 2 times x plus (0) equals 0 over the reals.
+
+00:06:10.720 --> 00:06:16.280
+Read the coefficients with their signs. a equals 1 b equals minus 2 c equals 0
+
+00:06:18.000 --> 00:06:25.320
+Substitute into the discriminant. D equals negative 2 squared minus 4 times 1 times the quantity 0,
+
+00:06:27.040 --> 00:06:33.720
+Simplify before taking the square root. D equals 4 minus the quantity 0, equals 4
+
+00:06:35.440 --> 00:06:42.920
+Use the opposite of the middle coefficient. x equals the quantity 2 plus or minus square root of 4, divided by 2
+
+00:06:44.640 --> 00:06:50.720
+Evaluate the radical. x equals the quantity 2 plus or minus 2, divided by 2
+
+00:06:52.440 --> 00:06:56.960
+Compute the plus and minus choices separately. x equals 2 or 0
+
+00:06:59.840 --> 00:07:06.680
+The parabola has minimum -1. Compare that height with zero to check the number of crossings or touches.
+
+00:07:08.960 --> 00:07:13.720
+Before looking back, say the rule in your own words. When would you use it?
+
+00:07:21.160 --> 00:07:37.520
+x equals minus b plus or minus square root of D over 2 times a. Write a times x squared plus b times x plus c equal to zero, with a nonzero. Positive D gives two real roots, zero gives one repeated root and negative D gives none in the reals.
+
+00:07:39.800 --> 00:07:51.240
+For this final problem, justify your answer. Include a way to check it. Solve x squared minus 2 times x plus (negative 8) equals 0 over the reals.
+
+00:08:17.000 --> 00:08:22.880
+Read the coefficients with their signs. a equals 1 b equals minus 2 c equals minus 8
+
+00:08:24.600 --> 00:08:31.560
+Substitute into the discriminant. D equals negative 2 squared minus 4 times 1 times negative 8
+
+00:08:33.280 --> 00:08:40.040
+Simplify before taking the square root. D equals 4 minus negative 32 equals 36
+
+00:08:41.760 --> 00:08:49.640
+Use the opposite of the middle coefficient. x equals the quantity 2 plus or minus square root of 36, divided by 2
+
+00:08:51.360 --> 00:08:57.520
+Evaluate the radical. x equals the quantity 2 plus or minus 6, divided by 2
+
+00:08:59.240 --> 00:09:04.040
+Compute the plus and minus choices separately. x equals 4 or minus 2
+
+00:09:06.920 --> 00:09:13.800
+The parabola has minimum -9. Compare that height with zero to check the number of crossings or touches.
+

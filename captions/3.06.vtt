@@ -1,0 +1,137 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.200
+Our focus today is Graphing periodic functions. Track the height of a rotating light over time.
+
+00:00:08.120 --> 00:00:12.360
+Which side faces the right angle? Take a moment to picture it.
+
+00:00:23.880 --> 00:00:28.480
+The hypotenuse is the longest side. The other two sides are legs.
+
+00:00:31.360 --> 00:00:35.840
+Amplitude is distance from midline to peak. Period is one repeat.
+
+00:00:38.720 --> 00:00:45.280
+Sine starts at zero and cosine at one before scaling. Tangent is sine divided by cosine.
+
+00:00:48.160 --> 00:00:56.000
+Track the height of a rotating light over time. y equals 2 sin(1 times x) plus 0. Describe the wave.
+
+00:01:00.800 --> 00:01:08.120
+A full turn repeats sine and cosine. Tangent repeats after half a turn and has gaps where cosine vanishes.
+
+00:01:11.960 --> 00:01:18.280
+Multiplying the input by b speeds up the turn. Divide the old period by b for positive b.
+
+00:01:22.120 --> 00:01:30.000
+Multiply the output to stretch vertically. Add h to shift up. Replacing x with x minus c shifts right by c.
+
+00:01:33.840 --> 00:01:38.920
+y equals a sine bx plus h. Trace the parts of the rule back to the picture.
+
+00:01:43.720 --> 00:01:51.040
+Watch how I decide where to begin. y equals 2 sin(1 times x) plus 0. Describe the wave.
+
+00:01:55.840 --> 00:02:00.080
+Read the multiplier outside the function. vertical scale equals 2
+
+00:02:02.960 --> 00:02:06.280
+Look at the vertical shift. midline y equals 0
+
+00:02:09.160 --> 00:02:15.280
+Divide the original repeat length by the input multiplier. period equals 2 pi over 1
+
+00:02:18.160 --> 00:02:22.720
+Follow the graph above and below its center. range: minus 2 to 2
+
+00:02:27.520 --> 00:02:32.080
+At zero the graph gives 0. Check that against the vertical axis.
+
+00:02:35.920 --> 00:02:44.920
+This time, we will share the work. What would you write first? y equals 1 cos(2 times x) plus 1. Describe the wave.
+
+00:03:01.240 --> 00:03:05.520
+Read the multiplier outside the function. vertical scale equals 1
+
+00:03:08.400 --> 00:03:12.600
+Pause here. What changes next, and what stays the same?
+
+00:03:26.040 --> 00:03:29.280
+Look at the vertical shift. midline y equals 1
+
+00:03:32.160 --> 00:03:37.960
+Divide the original repeat length by the input multiplier. period equals 2 pi over 2
+
+00:03:40.840 --> 00:03:45.200
+Follow the graph above and below its center. range: 0 to 2
+
+00:03:50.000 --> 00:03:54.440
+At zero the graph gives 2. Check that against the vertical axis.
+
+00:03:58.280 --> 00:04:01.880
+Does tangent have amplitude one? What would you change?
+
+00:04:13.400 --> 00:04:18.160
+Tangent grows without bound near its gaps. Never connect across them.
+
+00:04:22.000 --> 00:04:31.280
+Try this one independently. Write one operation on each line. y equals 1 tan(1 times x) plus 0. Describe the wave.
+
+00:05:03.960 --> 00:05:08.240
+Read the multiplier outside the function. vertical scale equals 1
+
+00:05:11.120 --> 00:05:14.440
+Look at the vertical shift. midline y equals 0
+
+00:05:17.320 --> 00:05:22.880
+Divide the original repeat length by the input multiplier. period equals pi over 1
+
+00:05:25.760 --> 00:05:30.200
+Follow the graph above and below its center. No bounded amplitude
+
+00:05:35.000 --> 00:05:39.560
+At zero the graph gives 0. Check that against the vertical axis.
+
+00:05:43.400 --> 00:05:53.000
+Here is a fresh example. See if you can explain each step out loud. y equals 3 sin(2 times x) plus 1. Describe the wave.
+
+00:06:27.600 --> 00:06:31.880
+Read the multiplier outside the function. vertical scale equals 3
+
+00:06:34.760 --> 00:06:38.000
+Look at the vertical shift. midline y equals 1
+
+00:06:40.880 --> 00:06:46.680
+Divide the original repeat length by the input multiplier. period equals 2 pi over 2
+
+00:06:49.560 --> 00:06:54.080
+Follow the graph above and below its center. range: minus 2 to 4
+
+00:06:58.880 --> 00:07:03.360
+At zero the graph gives 1. Check that against the vertical axis.
+
+00:07:07.200 --> 00:07:12.000
+Before looking back, say the rule in your own words. When would you use it?
+
+00:07:24.480 --> 00:07:39.000
+y equals a sine bx plus h. Amplitude is distance from midline to peak. Period is one repeat. Multiply the output to stretch vertically. Add h to shift up. Replacing x with x minus c shifts right by c.
+
+00:07:42.840 --> 00:07:52.960
+For this final problem, justify your answer. Include a way to check it. y equals 2 cos(3 times x) plus 2. Describe the wave.
+
+00:08:36.200 --> 00:08:40.440
+Read the multiplier outside the function. vertical scale equals 2
+
+00:08:43.320 --> 00:08:46.480
+Look at the vertical shift. midline y equals 2
+
+00:08:49.360 --> 00:08:55.200
+Divide the original repeat length by the input multiplier. period equals 2 pi over 3
+
+00:08:58.080 --> 00:09:02.440
+Follow the graph above and below its center. range: 0 to 4
+
+00:09:07.240 --> 00:09:11.640
+At zero the graph gives 4. Check that against the vertical axis.
+

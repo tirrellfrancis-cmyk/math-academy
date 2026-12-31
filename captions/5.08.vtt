@@ -1,0 +1,137 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.360
+Our focus today is Completing the square. Find the lowest cost on a curved graph.
+
+00:00:07.160 --> 00:00:11.360
+What does an equals sign promise? Take a moment to picture it.
+
+00:00:22.040 --> 00:00:26.640
+The two sides name the same value. You can check by substitution.
+
+00:00:29.320 --> 00:00:32.160
+The vertex is the turning point of a parabola.
+
+00:00:34.840 --> 00:00:39.240
+A perfect square trinomial has two equal binomial factors.
+
+00:00:41.920 --> 00:00:49.440
+Find the lowest cost on a curved graph. Find the vertex of y equals x squared plus 4 times x plus 1.
+
+00:00:53.880 --> 00:00:57.520
+Split the middle strip equally along two sides of the square.
+
+00:01:01.080 --> 00:01:06.000
+The missing corner has side half the middle coefficient. Square it to fill the corner.
+
+00:01:09.560 --> 00:01:16.560
+Subtract the same amount to preserve value. First factor out a nonunit leading coefficient if necessary.
+
+00:01:20.120 --> 00:01:28.200
+x squared plus 2 times a times x plus a squared equals x plus a squared . Trace the parts of the rule back to the picture.
+
+00:01:32.640 --> 00:01:39.760
+Watch how I decide where to begin. Find the vertex of y equals x squared plus 4 times x plus 1.
+
+00:01:44.200 --> 00:01:47.680
+Halve the middle coefficient. 4 over 2 equals 2
+
+00:01:50.360 --> 00:01:56.840
+Add and subtract its square. y equals x squared plus 4 times x plus 4 minus 4 plus 1
+
+00:01:59.520 --> 00:02:06.680
+Group the first three terms as a square. y equals the quantity x plus 2, squared plus negative 3
+
+00:02:09.360 --> 00:02:14.560
+Find where the square vanishes. vertex equals minus 2, minus 3
+
+00:02:19.000 --> 00:02:24.480
+At negative 2, the square becomes zero. The smallest output is -3.
+
+00:02:28.040 --> 00:02:36.800
+This time, we will share the work. What would you write first? Find the vertex of y equals x squared plus 6 times x plus 1.
+
+00:02:51.920 --> 00:02:55.480
+Halve the middle coefficient. 6 over 2 equals 3
+
+00:02:58.160 --> 00:03:02.360
+Pause here. What changes next, and what stays the same?
+
+00:03:14.840 --> 00:03:21.440
+Add and subtract its square. y equals x squared plus 6 times x plus 9 minus 9 plus 1
+
+00:03:24.120 --> 00:03:30.840
+Group the first three terms as a square. y equals the quantity x plus 3, squared plus negative 8
+
+00:03:33.520 --> 00:03:38.760
+Find where the square vanishes. vertex equals minus 3, minus 8
+
+00:03:43.200 --> 00:03:48.680
+At negative 3, the square becomes zero. The smallest output is -8.
+
+00:03:52.240 --> 00:03:55.840
+Can we simply add the missing corner? What would you change?
+
+00:04:06.520 --> 00:04:09.960
+Balance the change by subtracting it in the expression.
+
+00:04:13.520 --> 00:04:22.600
+Try this one independently. Write one operation on each line. Find the vertex of y equals x squared plus 10 times x plus 1.
+
+00:04:52.880 --> 00:04:56.400
+Halve the middle coefficient. 10 over 2 equals 5
+
+00:04:59.080 --> 00:05:06.440
+Add and subtract its square. y equals x squared plus 10 times x plus 25 minus 25 plus 1
+
+00:05:09.120 --> 00:05:16.520
+Group the first three terms as a square. y equals the quantity x plus 5, squared plus negative 24
+
+00:05:19.200 --> 00:05:24.800
+Find where the square vanishes. vertex equals minus 5, minus 24
+
+00:05:29.240 --> 00:05:35.080
+At negative 5, the square becomes zero. The smallest output is -24.
+
+00:05:38.640 --> 00:05:47.960
+Here is a fresh example. See if you can explain each step out loud. Find the vertex of y equals x squared plus 8 times x plus 1.
+
+00:06:20.000 --> 00:06:23.400
+Halve the middle coefficient. 8 over 2 equals 4
+
+00:06:26.080 --> 00:06:33.080
+Add and subtract its square. y equals x squared plus 8 times x plus 16 minus 16 plus 1
+
+00:06:35.760 --> 00:06:42.760
+Group the first three terms as a square. y equals the quantity x plus 4, squared plus negative 15
+
+00:06:45.440 --> 00:06:50.920
+Find where the square vanishes. vertex equals minus 4, minus 15
+
+00:06:55.360 --> 00:07:01.120
+At negative 4, the square becomes zero. The smallest output is -15.
+
+00:07:04.680 --> 00:07:09.480
+Before looking back, say the rule in your own words. When would you use it?
+
+00:07:21.040 --> 00:07:36.080
+x squared plus 2 times a times x plus a squared equals x plus a squared . The vertex is the turning point of a parabola. Subtract the same amount to preserve value. First factor out a nonunit leading coefficient if necessary.
+
+00:07:39.640 --> 00:07:49.760
+For this final problem, justify your answer. Include a way to check it. Find the vertex of y equals x squared plus 14 times x plus 1.
+
+00:08:29.840 --> 00:08:33.600
+Halve the middle coefficient. 14 over 2 equals 7
+
+00:08:36.280 --> 00:08:43.800
+Add and subtract its square. y equals x squared plus 14 times x plus 49 minus 49 plus 1
+
+00:08:46.480 --> 00:08:53.840
+Group the first three terms as a square. y equals the quantity x plus 7, squared plus negative 48
+
+00:08:56.520 --> 00:09:02.080
+Find where the square vanishes. vertex equals minus 7, minus 48
+
+00:09:06.520 --> 00:09:12.320
+At negative 7, the square becomes zero. The smallest output is -48.
+

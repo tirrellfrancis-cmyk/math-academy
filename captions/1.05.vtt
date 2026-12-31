@@ -1,0 +1,167 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.040
+Our focus today is A line from two points. Recover a pricing rule from two readings on a meter.
+
+00:00:07.760 --> 00:00:11.240
+What does slope measure? Take a moment to picture it.
+
+00:00:21.520 --> 00:00:24.960
+Vertical change for each unit of horizontal change.
+
+00:00:27.520 --> 00:00:30.600
+In slope-intercept form, m is the rate.
+
+00:00:33.160 --> 00:00:36.680
+The letter b is the starting height where x equals zero.
+
+00:00:39.240 --> 00:00:48.480
+Recover a pricing rule from two readings on a meter. Use (−1, −1) and (1, 3). Write the line.
+
+00:00:52.760 --> 00:00:56.480
+Each horizontal step contributes the same change in height.
+
+00:00:59.920 --> 00:01:04.480
+After x steps, the change is m times x. Add the starting height.
+
+00:01:07.920 --> 00:01:13.560
+Use either known point to solve for the starting height. This requires a nonvertical line.
+
+00:01:17.000 --> 00:01:21.520
+y  equals  mx  plus  b. Trace the parts of the rule back to the picture.
+
+00:01:25.800 --> 00:01:34.240
+Watch how I decide where to begin. Use (−1, −1) and (1, 3). Write the line.
+
+00:01:38.520 --> 00:01:41.880
+rise  equals  3  minus    minus 1   equals  4
+
+00:01:44.440 --> 00:01:47.640
+run  equals  1  minus    minus 1   equals  2
+
+00:01:50.200 --> 00:01:52.920
+m  equals  4  over  2  equals  2
+
+00:01:55.480 --> 00:01:58.120
+3  equals  2  times  1  plus  b
+
+00:02:00.680 --> 00:02:03.520
+b  equals  3  minus   2   equals  1
+
+00:02:06.080 --> 00:02:08.840
+y  equals  2 times x  plus  1
+
+00:02:13.120 --> 00:02:19.440
+For one step right, the vertical change is 2. Starting at height 1, that lands at 3.
+
+00:02:22.880 --> 00:02:32.520
+This time, we will share the work. What would you write first? Use (−1, 3) and (1, 1). Write the line.
+
+00:02:47.080 --> 00:02:50.360
+rise  equals  1  minus   3   equals   minus 2
+
+00:02:52.920 --> 00:02:57.160
+Pause here. What changes next, and what stays the same?
+
+00:03:09.160 --> 00:03:12.360
+run  equals  1  minus    minus 1   equals  2
+
+00:03:14.920 --> 00:03:18.520
+m  equals   minus 2  over  2  equals   minus 1
+
+00:03:21.080 --> 00:03:24.160
+1  equals   minus 1  times  1  plus  b
+
+00:03:26.720 --> 00:03:30.320
+b  equals  1  minus    minus 1   equals  2
+
+00:03:32.880 --> 00:03:36.000
+y  equals   minus 1 times x  plus  2
+
+00:03:40.280 --> 00:03:47.040
+For one step right, the vertical change is -1. Starting at height 2, that lands at 1.
+
+00:03:50.480 --> 00:03:54.360
+Is the first height always the intercept? What would you change?
+
+00:04:04.640 --> 00:04:09.960
+Only when its x coordinate is zero. Remove the accumulated change first.
+
+00:04:13.400 --> 00:04:24.160
+Try this one independently. Write one operation on each line. Use (−1, −3) and (1, −1). Write the line.
+
+00:04:53.280 --> 00:04:57.000
+rise  equals   minus 1  minus    minus 3   equals  2
+
+00:04:59.560 --> 00:05:02.760
+run  equals  1  minus    minus 1   equals  2
+
+00:05:05.320 --> 00:05:08.080
+m  equals  2  over  2  equals  1
+
+00:05:10.640 --> 00:05:14.120
+ minus 1  equals  1  times  1  plus  b
+
+00:05:16.680 --> 00:05:20.240
+b  equals   minus 1  minus   1   equals   minus 2
+
+00:05:22.800 --> 00:05:25.560
+y  equals  1 times x  minus  2
+
+00:05:29.840 --> 00:05:36.960
+For one step right, the vertical change is 1. Starting at height -2, that lands at -1.
+
+00:05:40.400 --> 00:05:51.040
+Here is a fresh example. See if you can explain each step out loud. Use (−1, −3) and (1, 1). Write the line.
+
+00:06:21.880 --> 00:06:25.160
+rise  equals  1  minus    minus 3   equals  4
+
+00:06:27.720 --> 00:06:30.960
+run  equals  1  minus    minus 1   equals  2
+
+00:06:33.520 --> 00:06:36.240
+m  equals  4  over  2  equals  2
+
+00:06:38.800 --> 00:06:41.440
+1  equals  2  times  1  plus  b
+
+00:06:44.000 --> 00:06:47.240
+b  equals  1  minus   2   equals   minus 1
+
+00:06:49.800 --> 00:06:52.640
+y  equals  2 times x  minus  1
+
+00:06:56.920 --> 00:07:03.640
+For one step right, the vertical change is 2. Starting at height -1, that lands at 1.
+
+00:07:07.080 --> 00:07:11.880
+Before looking back, say the rule in your own words. When would you use it?
+
+00:07:23.000 --> 00:07:33.280
+y  equals  mx  plus  b. In slope-intercept form, m is the rate. Use either known point to solve for the starting height. This requires a nonvertical line.
+
+00:07:36.720 --> 00:07:47.800
+For this final problem, justify your answer. Include a way to check it. Use (−1, 0) and (1, −4). Write the line.
+
+00:08:26.360 --> 00:08:30.280
+rise  equals   minus 4  minus   0   equals   minus 4
+
+00:08:32.840 --> 00:08:36.040
+run  equals  1  minus    minus 1   equals  2
+
+00:08:38.600 --> 00:08:42.160
+m  equals   minus 4  over  2  equals   minus 2
+
+00:08:44.720 --> 00:08:48.680
+ minus 4  equals   minus 2  times  1  plus  b
+
+00:08:51.240 --> 00:08:55.240
+b  equals   minus 4  minus    minus 2   equals   minus 2
+
+00:08:57.800 --> 00:09:00.960
+y  equals   minus 2 times x  minus  2
+
+00:09:05.240 --> 00:09:12.640
+For one step right, the vertical change is -2. Starting at height -2, that lands at -4.
+

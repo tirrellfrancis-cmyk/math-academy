@@ -1,0 +1,167 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.520
+Our focus today is Axis intercepts. Read when an account hits zero and how much it held at the start.
+
+00:00:08.360 --> 00:00:13.680
+What is the height of any point on the horizontal axis? Take a moment to picture it.
+
+00:00:24.760 --> 00:00:26.920
+Its y coordinate is zero.
+
+00:00:29.680 --> 00:00:32.280
+An intercept is a meeting with an axis.
+
+00:00:35.040 --> 00:00:40.840
+The x-intercept has zero height. The y-intercept has zero horizontal displacement.
+
+00:00:43.600 --> 00:00:50.880
+Read when an account hits zero and how much it held at the start. Find both intercepts. y = 2x + 2
+
+00:00:55.480 --> 00:01:00.320
+Cover the vertical axis with a finger. All its addresses start with zero.
+
+00:01:04.000 --> 00:01:08.280
+For the other crossing set the output to zero and undo the arithmetic.
+
+00:01:11.960 --> 00:01:15.760
+Remember that the other coordinate vanishes at each crossing.
+
+00:01:19.440 --> 00:01:25.040
+x  equals  0   or   y  equals  0. Trace the parts of the rule back to the picture.
+
+00:01:29.640 --> 00:01:35.480
+Watch how I decide where to begin. Find both intercepts. y = 2x + 2
+
+00:01:40.080 --> 00:01:44.320
+x  equals  0  gives  y  equals  2  times  0  plus   2 
+
+00:01:47.080 --> 00:01:48.600
+y  equals  2
+
+00:01:51.360 --> 00:01:54.240
+0  equals  2 times x  plus   2 
+
+00:01:57.000 --> 00:01:59.480
+2 times x  equals   minus 2
+
+00:02:02.240 --> 00:02:06.360
+x  equals   minus 2  over   2   equals   minus 1
+
+00:02:09.120 --> 00:02:12.320
+  minus 1, 0    and    0, 2 
+
+00:02:16.920 --> 00:02:22.160
+The graph crosses the horizontal axis at -1 and the vertical axis at 2.
+
+00:02:25.840 --> 00:02:33.760
+This time, we will share the work. What would you write first? Find both intercepts. y = −1x + 2
+
+00:02:49.440 --> 00:02:54.120
+x  equals  0  gives  y  equals   minus 1  times  0  plus   2 
+
+00:02:56.880 --> 00:03:01.120
+Pause here. What changes next, and what stays the same?
+
+00:03:14.040 --> 00:03:15.560
+y  equals  2
+
+00:03:18.320 --> 00:03:21.640
+0  equals   minus 1 times x  plus   2 
+
+00:03:24.400 --> 00:03:27.360
+ minus 1 times x  equals   minus 2
+
+00:03:30.120 --> 00:03:33.680
+x  equals   minus 2  over    minus 1   equals  2
+
+00:03:36.440 --> 00:03:39.160
+ 2, 0    and    0, 2 
+
+00:03:43.760 --> 00:03:48.560
+The graph crosses the horizontal axis at 2 and the vertical axis at 2.
+
+00:03:52.240 --> 00:03:57.400
+To find the x-intercept, should we set x to zero? What would you change?
+
+00:04:08.480 --> 00:04:13.160
+Set y to zero. The remaining coordinate tells how far across.
+
+00:04:16.840 --> 00:04:24.880
+Try this one independently. Write one operation on each line. Find both intercepts. y = 1x − 3
+
+00:04:56.280 --> 00:05:01.000
+x  equals  0  gives  y  equals  1  times  0  plus    minus 3 
+
+00:05:03.760 --> 00:05:05.640
+y  equals   minus 3
+
+00:05:08.400 --> 00:05:11.760
+0  equals  1 times x  plus    minus 3 
+
+00:05:14.520 --> 00:05:17.200
+1 times x  equals  3
+
+00:05:19.960 --> 00:05:22.760
+x  equals  3  over   1   equals  3
+
+00:05:25.520 --> 00:05:28.640
+ 3, 0    and    0,  minus 3 
+
+00:05:33.240 --> 00:05:38.480
+The graph crosses the horizontal axis at 3 and the vertical axis at -3.
+
+00:05:42.160 --> 00:05:50.680
+Here is a fresh example. See if you can explain each step out loud. Find both intercepts. y = −2x + 4
+
+00:06:23.920 --> 00:06:28.600
+x  equals  0  gives  y  equals   minus 2  times  0  plus   4 
+
+00:06:31.360 --> 00:06:32.880
+y  equals  4
+
+00:06:35.640 --> 00:06:38.960
+0  equals   minus 2 times x  plus   4 
+
+00:06:41.720 --> 00:06:45.040
+ minus 2 times x  equals   minus 4
+
+00:06:47.800 --> 00:06:51.400
+x  equals   minus 4  over    minus 2   equals  2
+
+00:06:54.160 --> 00:06:56.840
+ 2, 0    and    0, 4 
+
+00:07:01.440 --> 00:07:06.280
+The graph crosses the horizontal axis at 2 and the vertical axis at 4.
+
+00:07:09.960 --> 00:07:14.760
+Before looking back, say the rule in your own words. When would you use it?
+
+00:07:26.760 --> 00:07:35.880
+x  equals  0   or   y  equals  0. An intercept is a meeting with an axis. Remember that the other coordinate vanishes at each crossing.
+
+00:07:39.560 --> 00:07:48.160
+For this final problem, justify your answer. Include a way to check it. Find both intercepts. y = 1x + 3
+
+00:08:29.680 --> 00:08:33.960
+x  equals  0  gives  y  equals  1  times  0  plus   3 
+
+00:08:36.720 --> 00:08:38.280
+y  equals  3
+
+00:08:41.040 --> 00:08:44.000
+0  equals  1 times x  plus   3 
+
+00:08:46.760 --> 00:08:49.360
+1 times x  equals   minus 3
+
+00:08:52.120 --> 00:08:56.200
+x  equals   minus 3  over   1   equals   minus 3
+
+00:08:58.960 --> 00:09:02.120
+  minus 3, 0    and    0, 3 
+
+00:09:06.720 --> 00:09:12.000
+The graph crosses the horizontal axis at -3 and the vertical axis at 3.
+

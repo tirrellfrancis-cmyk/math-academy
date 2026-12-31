@@ -1,0 +1,152 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.200
+Our focus today is Factoring and finding roots. Find when a changing quantity reaches zero.
+
+00:00:07.720 --> 00:00:11.920
+What does an equals sign promise? Take a moment to picture it.
+
+00:00:21.000 --> 00:00:25.600
+The two sides name the same value. You can check by substitution.
+
+00:00:27.880 --> 00:00:31.880
+A root solves the equation when the polynomial is set to zero.
+
+00:00:34.160 --> 00:00:40.400
+A zero is an input with output zero. The graph touches or crosses the horizontal axis there.
+
+00:00:42.680 --> 00:00:49.720
+Find when a changing quantity reaches zero. Find zeros of x squared minus 3 times x plus 2.
+
+00:00:53.520 --> 00:01:00.280
+For a leading coefficient of one, expansion adds the two constants in the middle and multiplies them at the end.
+
+00:01:03.320 --> 00:01:08.680
+Find a pair satisfying both conditions. Write a product of two binomials.
+
+00:01:11.720 --> 00:01:15.960
+A product is zero exactly when at least one factor is zero.
+
+00:01:19.000 --> 00:01:25.160
+x plus p times x plus q equals 0. Trace the parts of the rule back to the picture.
+
+00:01:28.960 --> 00:01:35.280
+Watch how I decide where to begin. Find zeros of x squared minus 3 times x plus 2.
+
+00:01:39.080 --> 00:01:44.200
+Check the product of the two constants. negative 1 times negative 2 equals 2
+
+00:01:46.480 --> 00:01:50.640
+Check their sum. minus 1 plus negative 2 equals minus 3
+
+00:01:52.920 --> 00:02:01.800
+Write each factor and set the product to zero. the quantity x minus 1, times the quantity x minus 2, equals 0
+
+00:02:04.080 --> 00:02:09.840
+Either factor can be zero. x minus 1 equals 0 or x minus 2 equals 0
+
+00:02:12.120 --> 00:02:16.600
+Undo subtraction in each equation. x equals 1 or x equals 2
+
+00:02:20.400 --> 00:02:27.560
+At each solution one factor is zero. Substitute one and get one minus 3 plus 2, which is zero.
+
+00:02:30.600 --> 00:02:38.640
+This time, we will share the work. What would you write first? Find zeros of x squared minus 4 times x plus 3.
+
+00:02:51.520 --> 00:02:56.640
+Check the product of the two constants. negative 1 times negative 3 equals 3
+
+00:02:58.920 --> 00:03:03.120
+Pause here. What changes next, and what stays the same?
+
+00:03:13.720 --> 00:03:17.760
+Check their sum. minus 1 plus negative 3 equals minus 4
+
+00:03:20.040 --> 00:03:28.600
+Write each factor and set the product to zero. the quantity x minus 1, times the quantity x minus 3, equals 0
+
+00:03:30.880 --> 00:03:36.600
+Either factor can be zero. x minus 1 equals 0 or x minus 3 equals 0
+
+00:03:38.880 --> 00:03:43.400
+Undo subtraction in each equation. x equals 1 or x equals 3
+
+00:03:47.200 --> 00:03:54.440
+At each solution one factor is zero. Substitute one and get one minus 4 plus 3, which is zero.
+
+00:03:57.480 --> 00:04:01.600
+Is the root of x minus three negative three? What would you change?
+
+00:04:10.680 --> 00:04:15.160
+Add three to both sides. Positive three makes that factor zero.
+
+00:04:18.200 --> 00:04:26.560
+Try this one independently. Write one operation on each line. Find zeros of x squared minus 5 times x plus 4.
+
+00:04:52.320 --> 00:04:57.440
+Check the product of the two constants. negative 1 times negative 4 equals 4
+
+00:04:59.720 --> 00:05:03.920
+Check their sum. minus 1 plus negative 4 equals minus 5
+
+00:05:06.200 --> 00:05:15.080
+Write each factor and set the product to zero. the quantity x minus 1, times the quantity x minus 4, equals 0
+
+00:05:17.360 --> 00:05:23.120
+Either factor can be zero. x minus 1 equals 0 or x minus 4 equals 0
+
+00:05:25.400 --> 00:05:29.880
+Undo subtraction in each equation. x equals 1 or x equals 4
+
+00:05:33.680 --> 00:05:40.960
+At each solution one factor is zero. Substitute one and get one minus 5 plus 4, which is zero.
+
+00:05:44.000 --> 00:05:52.640
+Here is a fresh example. See if you can explain each step out loud. Find zeros of x squared minus 2 times x plus 1.
+
+00:06:19.920 --> 00:06:25.080
+Check the product of the two constants. negative 1 times negative 1 equals 1
+
+00:06:27.360 --> 00:06:31.440
+Check their sum. minus 1 plus negative 1 equals minus 2
+
+00:06:33.720 --> 00:06:42.680
+Write each factor and set the product to zero. the quantity x minus 1, times the quantity x minus 1, equals 0
+
+00:06:44.960 --> 00:06:50.720
+Either factor can be zero. x minus 1 equals 0 or x minus 1 equals 0
+
+00:06:53.000 --> 00:06:57.560
+Undo subtraction in each equation. x equals 1 or x equals 1
+
+00:07:01.360 --> 00:07:08.600
+At each solution one factor is zero. Substitute one and get one minus 2 plus 1, which is zero.
+
+00:07:11.640 --> 00:07:16.440
+Before looking back, say the rule in your own words. When would you use it?
+
+00:07:26.280 --> 00:07:37.800
+x plus p times x plus q equals 0. A root solves the equation when the polynomial is set to zero. A product is zero exactly when at least one factor is zero.
+
+00:07:40.840 --> 00:07:50.000
+For this final problem, justify your answer. Include a way to check it. Find zeros of x squared minus 6 times x plus 5.
+
+00:08:24.120 --> 00:08:29.360
+Check the product of the two constants. negative 1 times negative 5 equals 5
+
+00:08:31.640 --> 00:08:35.880
+Check their sum. minus 1 plus negative 5 equals minus 6
+
+00:08:38.160 --> 00:08:47.080
+Write each factor and set the product to zero. the quantity x minus 1, times the quantity x minus 5, equals 0
+
+00:08:49.360 --> 00:08:55.160
+Either factor can be zero. x minus 1 equals 0 or x minus 5 equals 0
+
+00:08:57.440 --> 00:09:02.000
+Undo subtraction in each equation. x equals 1 or x equals 5
+
+00:09:05.800 --> 00:09:13.080
+At each solution one factor is zero. Substitute one and get one minus 6 plus 5, which is zero.
+

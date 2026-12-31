@@ -1,0 +1,137 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.080
+Our focus today is Law of cosines. Find a straight distance between the ends of two paths.
+
+00:00:07.720 --> 00:00:11.960
+Which side faces the right angle? Take a moment to picture it.
+
+00:00:21.880 --> 00:00:26.480
+The hypotenuse is the longest side. The other two sides are legs.
+
+00:00:28.960 --> 00:00:32.000
+Angle C sits between known sides a and b.
+
+00:00:34.480 --> 00:00:36.840
+Side c lies across from C.
+
+00:00:39.320 --> 00:00:47.160
+Find a straight distance between the ends of two paths. Two paths of 2 and 4 meet at 60 degrees . Find the gap.
+
+00:00:51.280 --> 00:00:57.280
+Project side b along side a. The remaining horizontal distance is a minus b cosine C.
+
+00:01:00.600 --> 00:01:05.680
+Square that distance and add the squared height, b squared times sine squared C.
+
+00:01:09.000 --> 00:01:15.000
+The two squared trig parts combine to b squared by the unit circle. The cross term remains.
+
+00:01:18.320 --> 00:01:26.040
+c squared equals a squared plus b squared minus 2 times ab cosine C. Trace the parts of the rule back to the picture.
+
+00:01:30.160 --> 00:01:36.920
+Watch how I decide where to begin. Two paths of 2 and 4 meet at 60 degrees . Find the gap.
+
+00:01:41.040 --> 00:01:50.680
+Use the angle between the two known paths. c squared equals 2 squared plus 4 squared minus 2 times 2 times 4 times cosine 60 degrees
+
+00:01:53.160 --> 00:02:02.000
+Square the lengths and substitute one half for cosine. c squared equals 4 plus 16 minus 16 times 0.5
+
+00:02:04.480 --> 00:02:07.800
+Subtract the correction. c squared equals 12
+
+00:02:10.280 --> 00:02:15.880
+Take the positive square root. c equals 2 square root of 3 is about 3.46
+
+00:02:20.000 --> 00:02:24.640
+The gap is between the difference 2 and sum 6 of the path lengths.
+
+00:02:27.960 --> 00:02:36.360
+This time, we will share the work. What would you write first? Two paths of 3 and 6 meet at 60 degrees . Find the gap.
+
+00:02:50.400 --> 00:03:00.040
+Use the angle between the two known paths. c squared equals 3 squared plus 6 squared minus 2 times 3 times 6 times cosine 60 degrees
+
+00:03:02.520 --> 00:03:06.720
+Pause here. What changes next, and what stays the same?
+
+00:03:18.280 --> 00:03:26.920
+Square the lengths and substitute one half for cosine. c squared equals 9 plus 36 minus 36 times 0.5
+
+00:03:29.400 --> 00:03:33.040
+Subtract the correction. c squared equals 27
+
+00:03:35.520 --> 00:03:41.280
+Take the positive square root. c equals 3 square root of 3 is about 5.2
+
+00:03:45.400 --> 00:03:49.520
+The gap is between the difference 3 and sum 9 of the path lengths.
+
+00:03:52.840 --> 00:03:56.360
+Can we always add two squares? What would you change?
+
+00:04:06.280 --> 00:04:10.240
+Only for a right included angle. Then cosine is zero.
+
+00:04:13.560 --> 00:04:22.280
+Try this one independently. Write one operation on each line. Two paths of 5 and 10 meet at 60 degrees . Find the gap.
+
+00:04:50.360 --> 00:05:00.240
+Use the angle between the two known paths. c squared equals 5 squared plus 10 squared minus 2 times 5 times 10 times cosine 60 degrees
+
+00:05:02.720 --> 00:05:12.320
+Square the lengths and substitute one half for cosine. c squared equals 25 plus 100 minus 100 times 0.5
+
+00:05:14.800 --> 00:05:18.520
+Subtract the correction. c squared equals 75
+
+00:05:21.000 --> 00:05:26.560
+Take the positive square root. c equals 5 square root of 3 is about 8.66
+
+00:05:30.680 --> 00:05:35.560
+The gap is between the difference 5 and sum 15 of the path lengths.
+
+00:05:38.880 --> 00:05:47.880
+Here is a fresh example. See if you can explain each step out loud. Two paths of 4 and 8 meet at 60 degrees . Find the gap.
+
+00:06:17.640 --> 00:06:27.240
+Use the angle between the two known paths. c squared equals 4 squared plus 8 squared minus 2 times 4 times 8 times cosine 60 degrees
+
+00:06:29.720 --> 00:06:39.200
+Square the lengths and substitute one half for cosine. c squared equals 16 plus 64 minus 64 times 0.5
+
+00:06:41.680 --> 00:06:45.160
+Subtract the correction. c squared equals 48
+
+00:06:47.640 --> 00:06:53.240
+Take the positive square root. c equals 4 square root of 3 is about 6.93
+
+00:06:57.360 --> 00:07:02.040
+The gap is between the difference 4 and sum 12 of the path lengths.
+
+00:07:05.360 --> 00:07:10.160
+Before looking back, say the rule in your own words. When would you use it?
+
+00:07:20.920 --> 00:07:34.360
+c squared equals a squared plus b squared minus 2 times ab cosine C. Angle C sits between known sides a and b. The two squared trig parts combine to b squared by the unit circle. The cross term remains.
+
+00:07:37.680 --> 00:07:47.560
+For this final problem, justify your answer. Include a way to check it. Two paths of 7 and 14 meet at 60 degrees . Find the gap.
+
+00:08:24.760 --> 00:08:35.200
+Use the angle between the two known paths. c squared equals 7 squared plus 14 squared minus 2 times 7 times 14 times cosine 60 degrees
+
+00:08:37.680 --> 00:08:48.640
+Square the lengths and substitute one half for cosine. c squared equals 49 plus 196 minus 196 times 0.5
+
+00:08:51.120 --> 00:08:55.440
+Subtract the correction. c squared equals 147
+
+00:08:57.920 --> 00:09:03.600
+Take the positive square root. c equals 7 square root of 3 is about 12.12
+
+00:09:07.720 --> 00:09:12.760
+The gap is between the difference 7 and sum 21 of the path lengths.
+

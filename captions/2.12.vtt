@@ -1,0 +1,137 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.200
+Our focus today is Cones. Measure the capacity and closed surface of a cone.
+
+00:00:06.920 --> 00:00:11.800
+How do length, area and volume differ? Take a moment to picture it.
+
+00:00:22.040 --> 00:00:27.680
+Count units along a path, squares across a surface, or cubes filling space.
+
+00:00:30.240 --> 00:00:34.400
+Radius r measures the base. Height h drops straight down.
+
+00:00:36.960 --> 00:00:40.040
+Slant s follows the surface from tip to rim.
+
+00:00:42.600 --> 00:00:51.400
+Measure the capacity and closed surface of a cone. Radius 3, height 4, slant 5. Find volume and surface area.
+
+00:00:55.680 --> 00:01:01.880
+A cone tapers just like a pyramid. Halfway from the tip a slice has one quarter the base area.
+
+00:01:05.280 --> 00:01:09.680
+The same slice fractions give one third the matching cylinder volume.
+
+00:01:13.080 --> 00:01:19.760
+Unroll the wrap into a sector of radius s. Half its arc length times s gives pi times r times s.
+
+00:01:23.160 --> 00:01:31.440
+V  equals   pi r squared h  over  3    S  equals   pi r squared   plus   pi rs. Trace the parts of the rule back to the picture.
+
+00:01:35.720 --> 00:01:43.600
+Watch how I decide where to begin. Radius 3, height 4, slant 5. Find volume and surface area.
+
+00:01:47.880 --> 00:01:51.040
+B  equals  3 squared  pi   equals  9 pi 
+
+00:01:53.600 --> 00:01:57.760
+V  equals  9 pi   times  4  over  3  equals  12 pi 
+
+00:02:00.320 --> 00:02:04.560
+wrap  equals   pi   times  3  times  5  equals  15 pi 
+
+00:02:07.120 --> 00:02:11.800
+S  equals  9 pi   plus  15 pi   equals  24 pi 
+
+00:02:16.080 --> 00:02:24.040
+Use square units for the outside and cubic units for the inside. Check the first measurement, 3, before multiplying.
+
+00:02:27.440 --> 00:02:36.920
+This time, we will share the work. What would you write first? Radius 6, height 8, slant 10. Find volume and surface area.
+
+00:02:51.400 --> 00:02:54.880
+B  equals  6 squared  pi   equals  36 pi 
+
+00:02:57.440 --> 00:03:01.640
+Pause here. What changes next, and what stays the same?
+
+00:03:13.560 --> 00:03:18.360
+V  equals  36 pi   times  8  over  3  equals  96 pi 
+
+00:03:20.920 --> 00:03:25.120
+wrap  equals   pi   times  6  times  10  equals  60 pi 
+
+00:03:27.680 --> 00:03:32.360
+S  equals  36 pi   plus  60 pi   equals  96 pi 
+
+00:03:36.640 --> 00:03:45.160
+Use square units for the outside and cubic units for the inside. Check the first measurement, 6, before multiplying.
+
+00:03:48.560 --> 00:03:52.920
+Can a surface measurement describe capacity? What would you change?
+
+00:04:03.160 --> 00:04:09.680
+Surface counts square patches. Capacity counts cubic units. Check the units on each answer.
+
+00:04:13.080 --> 00:04:23.280
+Try this one independently. Write one operation on each line. Radius 9, height 12, slant 15. Find volume and surface area.
+
+00:04:52.240 --> 00:04:55.720
+B  equals  9 squared  pi   equals  81 pi 
+
+00:04:58.280 --> 00:05:03.640
+V  equals  81 pi   times  12  over  3  equals  324 pi 
+
+00:05:06.200 --> 00:05:11.520
+wrap  equals   pi   times  9  times  15  equals  135 pi 
+
+00:05:14.080 --> 00:05:20.520
+S  equals  81 pi   plus  135 pi   equals  216 pi 
+
+00:05:24.800 --> 00:05:32.800
+Use square units for the outside and cubic units for the inside. Check the first measurement, 9, before multiplying.
+
+00:05:36.200 --> 00:05:46.760
+Here is a fresh example. See if you can explain each step out loud. Radius 12, height 16, slant 20. Find volume and surface area.
+
+00:06:17.440 --> 00:06:21.720
+B  equals  12 squared  pi   equals  144 pi 
+
+00:06:24.280 --> 00:06:30.840
+V  equals  144 pi   times  16  over  3  equals  768 pi 
+
+00:06:33.400 --> 00:06:38.320
+wrap  equals   pi   times  12  times  20  equals  240 pi 
+
+00:06:40.880 --> 00:06:47.640
+S  equals  144 pi   plus  240 pi   equals  384 pi 
+
+00:06:51.920 --> 00:07:00.000
+Use square units for the outside and cubic units for the inside. Check the first measurement, 12, before multiplying.
+
+00:07:03.400 --> 00:07:08.160
+Before looking back, say the rule in your own words. When would you use it?
+
+00:07:19.240 --> 00:07:35.880
+V  equals   pi r squared h  over  3    S  equals   pi r squared   plus   pi rs. Radius r measures the base. Height h drops straight down. Unroll the wrap into a sector of radius s. Half its arc length times s gives pi times r times s.
+
+00:07:39.280 --> 00:07:50.440
+For this final problem, justify your answer. Include a way to check it. Radius 18, height 24, slant 30. Find volume and surface area.
+
+00:08:28.800 --> 00:08:33.160
+B  equals  18 squared  pi   equals  324 pi 
+
+00:08:35.720 --> 00:08:42.840
+V  equals  324 pi   times  24  over  3  equals  2592 pi 
+
+00:08:45.400 --> 00:08:50.520
+wrap  equals   pi   times  18  times  30  equals  540 pi 
+
+00:08:53.080 --> 00:09:00.160
+S  equals  324 pi   plus  540 pi   equals  864 pi 
+
+00:09:04.440 --> 00:09:12.640
+Use square units for the outside and cubic units for the inside. Check the first measurement, 18, before multiplying.
+

@@ -1,0 +1,137 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.400
+Our focus today is Function transformations. Move the bottom of a curved skate ramp to a new position.
+
+00:00:08.200 --> 00:00:12.400
+What does an equals sign promise? Take a moment to picture it.
+
+00:00:23.280 --> 00:00:27.880
+The two sides name the same value. You can check by substitution.
+
+00:00:30.600 --> 00:00:35.360
+A parent function is the starting rule. A translation slides the graph.
+
+00:00:38.080 --> 00:00:42.880
+The shift h acts inside the input. The shift k adds to every output.
+
+00:00:45.600 --> 00:00:54.960
+Move the bottom of a curved skate ramp to a new position. Locate the vertex of y equals (x minus (2)) squared plus (1).
+
+00:00:59.480 --> 00:01:04.600
+To recover the original input zero, solve x minus h equals zero.
+
+00:01:08.240 --> 00:01:13.040
+Adding k raises each point by k when positive. Negative k lowers it.
+
+00:01:16.680 --> 00:01:24.840
+Multiplying the output stretches by the absolute factor. A negative factor also reflects across the horizontal axis.
+
+00:01:28.480 --> 00:01:34.040
+y equals x minus h squared plus k. Trace the parts of the rule back to the picture.
+
+00:01:38.560 --> 00:01:46.840
+Watch how I decide where to begin. Locate the vertex of y equals (x minus (2)) squared plus (1).
+
+00:01:51.360 --> 00:01:56.560
+Set the inside equal to zero. x minus the quantity 2, equals 0
+
+00:01:59.280 --> 00:02:01.760
+Undo subtraction. x equals 2
+
+00:02:04.480 --> 00:02:11.200
+Substitute that input to get the minimum. y equals 0 squared plus the quantity 1, equals 1
+
+00:02:13.920 --> 00:02:18.880
+List horizontal position before height. vertex equals 2, 1
+
+00:02:23.400 --> 00:02:28.560
+One unit to either side, the height becomes 2. Both sides mirror each other.
+
+00:02:32.200 --> 00:02:42.600
+This time, we will share the work. What would you write first? Locate the vertex of y equals (x minus (negative 1)) squared plus (2).
+
+00:02:58.000 --> 00:03:02.600
+Set the inside equal to zero. x minus negative 1 equals 0
+
+00:03:05.320 --> 00:03:09.520
+Pause here. What changes next, and what stays the same?
+
+00:03:22.200 --> 00:03:25.200
+Undo subtraction. x equals minus 1
+
+00:03:27.920 --> 00:03:34.560
+Substitute that input to get the minimum. y equals 0 squared plus the quantity 2, equals 2
+
+00:03:37.280 --> 00:03:42.680
+List horizontal position before height. vertex equals minus 1, 2
+
+00:03:47.200 --> 00:03:52.400
+One unit to either side, the height becomes 3. Both sides mirror each other.
+
+00:03:56.040 --> 00:03:59.520
+Does x minus two move left? What would you change?
+
+00:04:10.400 --> 00:04:15.000
+The new input two makes the inside zero. The vertex moves right two.
+
+00:04:18.640 --> 00:04:29.320
+Try this one independently. Write one operation on each line. Locate the vertex of y equals (x minus (1)) squared plus (negative 2).
+
+00:05:00.080 --> 00:05:05.320
+Set the inside equal to zero. x minus the quantity 1, equals 0
+
+00:05:08.040 --> 00:05:10.600
+Undo subtraction. x equals 1
+
+00:05:13.320 --> 00:05:19.800
+Substitute that input to get the minimum. y equals 0 squared plus negative 2 equals minus 2
+
+00:05:22.520 --> 00:05:27.880
+List horizontal position before height. vertex equals 1, minus 2
+
+00:05:32.400 --> 00:05:38.040
+One unit to either side, the height becomes -1. Both sides mirror each other.
+
+00:05:41.680 --> 00:05:53.160
+Here is a fresh example. See if you can explain each step out loud. Locate the vertex of y equals (x minus (negative 2)) squared plus (negative 1).
+
+00:06:25.760 --> 00:06:30.400
+Set the inside equal to zero. x minus negative 2 equals 0
+
+00:06:33.120 --> 00:06:36.040
+Undo subtraction. x equals minus 2
+
+00:06:38.760 --> 00:06:45.280
+Substitute that input to get the minimum. y equals 0 squared plus negative 1 equals minus 1
+
+00:06:48.000 --> 00:06:53.760
+List horizontal position before height. vertex equals minus 2, minus 1
+
+00:06:58.280 --> 00:07:03.600
+One unit to either side, the height becomes 0. Both sides mirror each other.
+
+00:07:07.240 --> 00:07:12.040
+Before looking back, say the rule in your own words. When would you use it?
+
+00:07:23.800 --> 00:07:39.400
+y equals x minus h squared plus k. A parent function is the starting rule. A translation slides the graph. Multiplying the output stretches by the absolute factor. A negative factor also reflects across the horizontal axis.
+
+00:07:43.040 --> 00:07:54.120
+For this final problem, justify your answer. Include a way to check it. Locate the vertex of y equals (x minus (0)) squared plus (3).
+
+00:08:34.840 --> 00:08:40.160
+Set the inside equal to zero. x minus the quantity 0, equals 0
+
+00:08:42.880 --> 00:08:45.520
+Undo subtraction. x equals 0
+
+00:08:48.240 --> 00:08:55.000
+Substitute that input to get the minimum. y equals 0 squared plus the quantity 3, equals 3
+
+00:08:57.720 --> 00:09:02.800
+List horizontal position before height. vertex equals 0, 3
+
+00:09:07.320 --> 00:09:12.480
+One unit to either side, the height becomes 4. Both sides mirror each other.
+

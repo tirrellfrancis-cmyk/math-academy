@@ -1,0 +1,137 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.920
+Our focus today is Law of sines. Survey an inaccessible distance using measured angles.
+
+00:00:07.560 --> 00:00:11.800
+Which side faces the right angle? Take a moment to picture it.
+
+00:00:21.680 --> 00:00:26.280
+The hypotenuse is the longest side. The other two sides are legs.
+
+00:00:28.760 --> 00:00:32.480
+Lowercase a is the side opposite angle A. Pair b with B.
+
+00:00:34.960 --> 00:00:38.440
+Use a known pair and a second angle to find its side.
+
+00:00:40.920 --> 00:00:51.040
+Survey an inaccessible distance using measured angles. Across a river. Side 2 faces 30 degrees . Find side b facing 60 degrees .
+
+00:00:55.160 --> 00:01:01.360
+Drop an altitude between sides a and b. Its length is a times sine B and also b times sine A.
+
+00:01:04.640 --> 00:01:09.240
+Equate the heights. Divide by both sines to get matching ratios.
+
+00:01:12.520 --> 00:01:18.080
+This works beyond right triangles. We use a familiar right triangle to check it.
+
+00:01:21.360 --> 00:01:26.600
+a over sine A equals b over sine B. Trace the parts of the rule back to the picture.
+
+00:01:30.720 --> 00:01:39.640
+Watch how I decide where to begin. Across a river. Side 2 faces 30 degrees . Find side b facing 60 degrees .
+
+00:01:43.760 --> 00:01:50.720
+Match each side to the angle across from it. b over sine 60 degrees equals 2 over sine 30 degrees
+
+00:01:53.200 --> 00:02:00.880
+Multiply both sides by sine of sixty degrees. b equals 2 times sine 60 degrees over sine 30 degrees
+
+00:02:03.360 --> 00:02:10.120
+Use exact special triangle values. b equals 2 times square root of 3 over 2 over 1 over 2
+
+00:02:12.600 --> 00:02:18.760
+The halves cancel. Round at the end. b equals 2 square root of 3 is about 3.46
+
+00:02:22.880 --> 00:02:27.000
+The larger angle has a longer side. Its length exceeds 2.
+
+00:02:30.280 --> 00:02:40.880
+This time, we will share the work. What would you write first? Across a river. Side 3 faces 30 degrees . Find side b facing 60 degrees .
+
+00:02:54.880 --> 00:03:01.880
+Match each side to the angle across from it. b over sine 60 degrees equals 3 over sine 30 degrees
+
+00:03:04.360 --> 00:03:08.560
+Pause here. What changes next, and what stays the same?
+
+00:03:20.080 --> 00:03:27.760
+Multiply both sides by sine of sixty degrees. b equals 3 times sine 60 degrees over sine 30 degrees
+
+00:03:30.240 --> 00:03:37.040
+Use exact special triangle values. b equals 3 times square root of 3 over 2 over 1 over 2
+
+00:03:39.520 --> 00:03:45.320
+The halves cancel. Round at the end. b equals 3 square root of 3 is about 5.2
+
+00:03:49.440 --> 00:03:53.600
+The larger angle has a longer side. Its length exceeds 3.
+
+00:03:56.880 --> 00:04:01.000
+Can you pair a side with the angle it touches? What would you change?
+
+00:04:10.880 --> 00:04:13.920
+Look across the triangle for the matching angle.
+
+00:04:17.200 --> 00:04:28.120
+Try this one independently. Write one operation on each line. Across a river. Side 5 faces 30 degrees . Find side b facing 60 degrees .
+
+00:04:56.080 --> 00:05:03.120
+Match each side to the angle across from it. b over sine 60 degrees equals 5 over sine 30 degrees
+
+00:05:05.600 --> 00:05:13.360
+Multiply both sides by sine of sixty degrees. b equals 5 times sine 60 degrees over sine 30 degrees
+
+00:05:15.840 --> 00:05:22.720
+Use exact special triangle values. b equals 5 times square root of 3 over 2 over 1 over 2
+
+00:05:25.200 --> 00:05:31.320
+The halves cancel. Round at the end. b equals 5 square root of 3 is about 8.66
+
+00:05:35.440 --> 00:05:39.640
+The larger angle has a longer side. Its length exceeds 5.
+
+00:05:42.920 --> 00:05:54.120
+Here is a fresh example. See if you can explain each step out loud. Across a river. Side 4 faces 30 degrees . Find side b facing 60 degrees .
+
+00:06:23.760 --> 00:06:30.760
+Match each side to the angle across from it. b over sine 60 degrees equals 4 over sine 30 degrees
+
+00:06:33.240 --> 00:06:40.920
+Multiply both sides by sine of sixty degrees. b equals 4 times sine 60 degrees over sine 30 degrees
+
+00:06:43.400 --> 00:06:50.200
+Use exact special triangle values. b equals 4 times square root of 3 over 2 over 1 over 2
+
+00:06:52.680 --> 00:06:58.840
+The halves cancel. Round at the end. b equals 4 square root of 3 is about 6.93
+
+00:07:02.960 --> 00:07:07.080
+The larger angle has a longer side. Its length exceeds 4.
+
+00:07:10.360 --> 00:07:15.160
+Before looking back, say the rule in your own words. When would you use it?
+
+00:07:25.840 --> 00:07:36.960
+a over sine A equals b over sine B. Lowercase a is the side opposite angle A. Pair b with B. This works beyond right triangles. We use a familiar right triangle to check it.
+
+00:07:40.240 --> 00:07:52.080
+For this final problem, justify your answer. Include a way to check it. Across a river. Side 7 faces 30 degrees . Find side b facing 60 degrees .
+
+00:08:29.120 --> 00:08:36.160
+Match each side to the angle across from it. b over sine 60 degrees equals 7 over sine 30 degrees
+
+00:08:38.640 --> 00:08:46.440
+Multiply both sides by sine of sixty degrees. b equals 7 times sine 60 degrees over sine 30 degrees
+
+00:08:48.920 --> 00:08:55.800
+Use exact special triangle values. b equals 7 times square root of 3 over 2 over 1 over 2
+
+00:08:58.280 --> 00:09:04.480
+The halves cancel. Round at the end. b equals 7 square root of 3 is about 12.12
+
+00:09:08.600 --> 00:09:12.800
+The larger angle has a longer side. Its length exceeds 7.
+

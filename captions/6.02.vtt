@@ -1,0 +1,131 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.320
+Our focus today is Vertical line test. Decide whether a graph assigns a single height to each horizontal position.
+
+00:00:09.400 --> 00:00:13.600
+What does an equals sign promise? Take a moment to picture it.
+
+00:00:26.200 --> 00:00:30.800
+The two sides name the same value. You can check by substitution.
+
+00:00:33.960 --> 00:00:37.080
+A vertical line fixes x while y varies.
+
+00:00:40.240 --> 00:00:43.760
+Each intersection is one possible output at that input.
+
+00:00:46.920 --> 00:00:56.000
+Decide whether a graph assigns a single height to each horizontal position. Test y equals x squared at x equals 1. Is it a function?
+
+00:01:01.240 --> 00:01:07.240
+Sweep the entire graph. A vertical line through two points means the input has two outputs.
+
+00:01:11.440 --> 00:01:17.120
+One counterexample disproves a function. One successful input alone cannot prove it.
+
+00:01:21.320 --> 00:01:26.320
+A horizontal line may meet many points. Different inputs may share a result.
+
+00:01:30.520 --> 00:01:34.680
+One x gives one y. Trace the parts of the rule back to the picture.
+
+00:01:39.920 --> 00:01:46.800
+Watch how I decide where to begin. Test y equals x squared at x equals 1. Is it a function?
+
+00:01:52.040 --> 00:01:55.080
+Hold the input fixed. y equals 1 squared
+
+00:01:58.240 --> 00:02:02.120
+Evaluate the square or the remaining difference. y equals 1
+
+00:02:05.280 --> 00:02:11.840
+Count the possible heights. Every real input has exactly one square. The entire graph passes.
+
+00:02:17.080 --> 00:02:22.240
+Opposite inputs can share output 1. Each input still has only one result.
+
+00:02:26.440 --> 00:02:34.880
+This time, we will share the work. What would you write first? Test x squared plus y squared equals 9 at x equals 0.
+
+00:02:52.720 --> 00:02:57.080
+Hold the input fixed. y squared equals 9 minus 0 squared
+
+00:03:00.240 --> 00:03:04.440
+Pause here. What changes next, and what stays the same?
+
+00:03:19.120 --> 00:03:23.480
+Evaluate the square or the remaining difference. y squared equals 9
+
+00:03:26.640 --> 00:03:31.000
+Count the possible heights. y equals plus or minus square root of 9
+
+00:03:34.160 --> 00:03:40.040
+Check whether the input has a unique output. Two heights at one input rule out a function of x.
+
+00:03:45.280 --> 00:03:48.960
+Both heights square to 9. Adding 0 gives nine.
+
+00:03:53.160 --> 00:03:56.880
+Should we sweep a horizontal line? What would you change?
+
+00:04:09.480 --> 00:04:13.760
+Hold x fixed. A vertical line tests one input at a time.
+
+00:04:17.960 --> 00:04:27.240
+Try this one independently. Write one operation on each line. Test y equals x squared at x equals negative 2. Is it a function?
+
+00:05:02.880 --> 00:05:06.320
+Hold the input fixed. y equals minus 2 squared
+
+00:05:09.480 --> 00:05:13.320
+Evaluate the square or the remaining difference. y equals 4
+
+00:05:16.480 --> 00:05:23.000
+Count the possible heights. Every real input has exactly one square. The entire graph passes.
+
+00:05:28.240 --> 00:05:33.400
+Opposite inputs can share output 4. Each input still has only one result.
+
+00:05:37.600 --> 00:05:46.600
+Here is a fresh example. See if you can explain each step out loud. Test x squared plus y squared equals 9 at x equals 1.
+
+00:06:24.360 --> 00:06:28.600
+Hold the input fixed. y squared equals 9 minus 1 squared
+
+00:06:31.760 --> 00:06:36.040
+Evaluate the square or the remaining difference. y squared equals 8
+
+00:06:39.200 --> 00:06:43.480
+Count the possible heights. y equals plus or minus square root of 8
+
+00:06:46.640 --> 00:06:52.520
+Check whether the input has a unique output. Two heights at one input rule out a function of x.
+
+00:06:57.760 --> 00:07:01.160
+Both heights square to 8. Adding 1 gives nine.
+
+00:07:05.360 --> 00:07:10.120
+Before looking back, say the rule in your own words. When would you use it?
+
+00:07:23.760 --> 00:07:33.160
+One x gives one y. A vertical line fixes x while y varies. A horizontal line may meet many points. Different inputs may share a result.
+
+00:07:37.360 --> 00:07:47.280
+For this final problem, justify your answer. Include a way to check it. Test x squared plus y squared equals 9 at x equals negative 2.
+
+00:08:34.480 --> 00:08:39.080
+Hold the input fixed. y squared equals 9 minus minus 2 squared
+
+00:08:42.240 --> 00:08:46.560
+Evaluate the square or the remaining difference. y squared equals 5
+
+00:08:49.720 --> 00:08:54.080
+Count the possible heights. y equals plus or minus square root of 5
+
+00:08:57.240 --> 00:09:03.120
+Check whether the input has a unique output. Two heights at one input rule out a function of x.
+
+00:09:08.360 --> 00:09:11.880
+Both heights square to 5. Adding 4 gives nine.
+

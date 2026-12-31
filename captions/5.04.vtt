@@ -1,0 +1,167 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.120
+Our focus today is Polynomial division. Recover a missing side from a rectangular area.
+
+00:00:07.520 --> 00:00:11.720
+What does an equals sign promise? Take a moment to picture it.
+
+00:00:20.000 --> 00:00:24.600
+The two sides name the same value. You can check by substitution.
+
+00:00:26.680 --> 00:00:30.920
+The divisor is the known side. The quotient is the missing factor.
+
+00:00:33.000 --> 00:00:36.920
+The remainder is what stays after removing complete products.
+
+00:00:39.000 --> 00:00:46.640
+Recover a missing side from a rectangular area. Divide x squared plus 4 times x plus 4 by x plus 2.
+
+00:00:50.080 --> 00:00:53.320
+Divide the leading terms to determine the first strip.
+
+00:00:56.080 --> 00:01:01.360
+Multiply back and subtract the entire strip. Repeat with the leftover area.
+
+00:01:04.120 --> 00:01:08.680
+Stop when the remainder has lower degree than the divisor or equals zero.
+
+00:01:11.440 --> 00:01:17.840
+dividend equals divisor times quotient plus remainder. Trace the parts of the rule back to the picture.
+
+00:01:21.280 --> 00:01:28.040
+Watch how I decide where to begin. Divide x squared plus 4 times x plus 4 by x plus 2.
+
+00:01:31.480 --> 00:01:35.200
+Divide the first terms. x squared over x equals x
+
+00:01:37.280 --> 00:01:46.280
+Multiply back and subtract the entire product. x squared plus 4 times x plus 4 minus the quantity x squared plus 2 times x,
+
+00:01:48.360 --> 00:01:51.320
+Collect what is left. 2 times x plus 4
+
+00:01:53.400 --> 00:01:57.520
+Divide the new leading terms. 2 times x over x equals 2
+
+00:01:59.600 --> 00:02:07.120
+Subtract the second product. 2 times x plus 4 minus 2 times the quantity x plus 2, equals 0
+
+00:02:09.200 --> 00:02:13.440
+Combine the two pieces of the quotient. quotient equals x plus 2
+
+00:02:16.880 --> 00:02:23.240
+Multiply the missing side by x plus two. The middle coefficient is 4, with zero remainder.
+
+00:02:26.000 --> 00:02:34.480
+This time, we will share the work. What would you write first? Divide x squared plus 5 times x plus 6 by x plus 2.
+
+00:02:46.240 --> 00:02:49.960
+Divide the first terms. x squared over x equals x
+
+00:02:52.040 --> 00:02:56.240
+Pause here. What changes next, and what stays the same?
+
+00:03:05.920 --> 00:03:15.000
+Multiply back and subtract the entire product. x squared plus 5 times x plus 6 minus the quantity x squared plus 2 times x,
+
+00:03:17.080 --> 00:03:20.160
+Collect what is left. 3 times x plus 6
+
+00:03:22.240 --> 00:03:26.400
+Divide the new leading terms. 3 times x over x equals 3
+
+00:03:28.480 --> 00:03:36.080
+Subtract the second product. 3 times x plus 6 minus 3 times the quantity x plus 2, equals 0
+
+00:03:38.160 --> 00:03:42.440
+Combine the two pieces of the quotient. quotient equals x plus 3
+
+00:03:45.880 --> 00:03:52.320
+Multiply the missing side by x plus two. The middle coefficient is 5, with zero remainder.
+
+00:03:55.080 --> 00:03:59.000
+Can we subtract only the leading term? What would you change?
+
+00:04:07.280 --> 00:04:11.480
+Subtract the entire product to avoid counting a strip twice.
+
+00:04:14.240 --> 00:04:23.000
+Try this one independently. Write one operation on each line. Divide x squared plus 7 times x plus 10 by x plus 2.
+
+00:04:46.480 --> 00:04:50.200
+Divide the first terms. x squared over x equals x
+
+00:04:52.280 --> 00:05:01.360
+Multiply back and subtract the entire product. x squared plus 7 times x plus 10 minus the quantity x squared plus 2 times x,
+
+00:05:03.440 --> 00:05:06.600
+Collect what is left. 5 times x plus 10
+
+00:05:08.680 --> 00:05:13.000
+Divide the new leading terms. 5 times x over x equals 5
+
+00:05:15.080 --> 00:05:22.840
+Subtract the second product. 5 times x plus 10 minus 5 times the quantity x plus 2, equals 0
+
+00:05:24.920 --> 00:05:29.240
+Combine the two pieces of the quotient. quotient equals x plus 5
+
+00:05:32.680 --> 00:05:39.120
+Multiply the missing side by x plus two. The middle coefficient is 7, with zero remainder.
+
+00:05:41.880 --> 00:05:50.840
+Here is a fresh example. See if you can explain each step out loud. Divide x squared plus 6 times x plus 8 by x plus 2.
+
+00:06:15.720 --> 00:06:19.440
+Divide the first terms. x squared over x equals x
+
+00:06:21.520 --> 00:06:30.480
+Multiply back and subtract the entire product. x squared plus 6 times x plus 8 minus the quantity x squared plus 2 times x,
+
+00:06:32.560 --> 00:06:35.600
+Collect what is left. 4 times x plus 8
+
+00:06:37.680 --> 00:06:41.840
+Divide the new leading terms. 4 times x over x equals 4
+
+00:06:43.920 --> 00:06:51.520
+Subtract the second product. 4 times x plus 8 minus 4 times the quantity x plus 2, equals 0
+
+00:06:53.600 --> 00:06:57.840
+Combine the two pieces of the quotient. quotient equals x plus 4
+
+00:07:01.280 --> 00:07:07.760
+Multiply the missing side by x plus two. The middle coefficient is 6, with zero remainder.
+
+00:07:10.520 --> 00:07:15.320
+Before looking back, say the rule in your own words. When would you use it?
+
+00:07:24.280 --> 00:07:36.560
+dividend equals divisor times quotient plus remainder. The divisor is the known side. The quotient is the missing factor. Stop when the remainder has lower degree than the divisor or equals zero.
+
+00:07:39.320 --> 00:07:49.080
+For this final problem, justify your answer. Include a way to check it. Divide x squared plus 9 times x plus 14 by x plus 2.
+
+00:08:20.160 --> 00:08:23.880
+Divide the first terms. x squared over x equals x
+
+00:08:25.960 --> 00:08:35.280
+Multiply back and subtract the entire product. x squared plus 9 times x plus 14 minus the quantity x squared plus 2 times x,
+
+00:08:37.360 --> 00:08:40.800
+Collect what is left. 7 times x plus 14
+
+00:08:42.880 --> 00:08:47.200
+Divide the new leading terms. 7 times x over x equals 7
+
+00:08:49.280 --> 00:08:57.320
+Subtract the second product. 7 times x plus 14 minus 7 times the quantity x plus 2, equals 0
+
+00:08:59.400 --> 00:09:03.680
+Combine the two pieces of the quotient. quotient equals x plus 7
+
+00:09:07.120 --> 00:09:13.600
+Multiply the missing side by x plus two. The middle coefficient is 9, with zero remainder.
+

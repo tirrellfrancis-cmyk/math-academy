@@ -1,0 +1,137 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Our focus today is Circles. Compare the rim of a wheel with the disk inside it.
+
+00:00:07.000 --> 00:00:11.880
+How do length, area and volume differ? Take a moment to picture it.
+
+00:00:24.520 --> 00:00:30.160
+Count units along a path, squares across a surface, or cubes filling space.
+
+00:00:33.320 --> 00:00:38.760
+Radius r runs from center to edge. Diameter d spans twice that distance.
+
+00:00:41.920 --> 00:00:49.000
+Circumference C goes around. Pi is circumference divided by diameter, about 3.14.
+
+00:00:52.160 --> 00:00:59.320
+Compare the rim of a wheel with the disk inside it. Wheel radius 2. Find diameter, rim length and area.
+
+00:01:04.600 --> 00:01:08.560
+Wrap string around the wheel. Its length is pi diameters.
+
+00:01:12.760 --> 00:01:17.920
+Alternate thin pizza slices tip up and tip down. They approach a rectangle.
+
+00:01:22.120 --> 00:01:26.600
+Its width is half the rim and height is the radius. Multiply for area.
+
+00:01:30.800 --> 00:01:37.040
+C  equals  2 pi r    A  equals   pi r squared . Trace the parts of the rule back to the picture.
+
+00:01:42.320 --> 00:01:49.000
+Watch how I decide where to begin. Wheel radius 2. Find diameter, rim length and area.
+
+00:01:54.280 --> 00:01:57.000
+d  equals  2  times  2  equals  4
+
+00:02:00.160 --> 00:02:03.400
+C  equals   pi   times  4  equals  4 pi 
+
+00:02:06.560 --> 00:02:09.120
+A  equals   pi   times  2 squared 
+
+00:02:12.280 --> 00:02:14.120
+A  equals  4 pi 
+
+00:02:19.400 --> 00:02:27.000
+The rim measures about 12.57 units. The disk covers about 12.57 square units.
+
+00:02:31.200 --> 00:02:39.560
+This time, we will share the work. What would you write first? Wheel radius 3. Find diameter, rim length and area.
+
+00:02:57.440 --> 00:03:00.240
+d  equals  2  times  3  equals  6
+
+00:03:03.400 --> 00:03:07.600
+Pause here. What changes next, and what stays the same?
+
+00:03:22.320 --> 00:03:25.600
+C  equals   pi   times  6  equals  6 pi 
+
+00:03:28.760 --> 00:03:31.320
+A  equals   pi   times  3 squared 
+
+00:03:34.480 --> 00:03:36.400
+A  equals  9 pi 
+
+00:03:41.680 --> 00:03:48.880
+The rim measures about 18.85 units. The disk covers about 28.27 square units.
+
+00:03:53.080 --> 00:03:56.840
+Do we square the diameter for area? What would you change?
+
+00:04:09.480 --> 00:04:13.400
+Halve it first to find the radius. Then square the radius.
+
+00:04:17.600 --> 00:04:26.280
+Try this one independently. Write one operation on each line. Wheel radius 5. Find diameter, rim length and area.
+
+00:05:02.080 --> 00:05:04.920
+d  equals  2  times  5  equals  10
+
+00:05:08.080 --> 00:05:11.320
+C  equals   pi   times  10  equals  10 pi 
+
+00:05:14.480 --> 00:05:17.120
+A  equals   pi   times  5 squared 
+
+00:05:20.280 --> 00:05:22.480
+A  equals  25 pi 
+
+00:05:27.760 --> 00:05:35.600
+The rim measures about 31.42 units. The disk covers about 78.54 square units.
+
+00:05:39.800 --> 00:05:48.760
+Here is a fresh example. See if you can explain each step out loud. Wheel radius 4. Find diameter, rim length and area.
+
+00:06:26.640 --> 00:06:29.400
+d  equals  2  times  4  equals  8
+
+00:06:32.560 --> 00:06:35.760
+C  equals   pi   times  8  equals  8 pi 
+
+00:06:38.920 --> 00:06:41.480
+A  equals   pi   times  4 squared 
+
+00:06:44.640 --> 00:06:46.680
+A  equals  16 pi 
+
+00:06:51.960 --> 00:06:59.760
+The rim measures about 25.13 units. The disk covers about 50.27 square units.
+
+00:07:03.960 --> 00:07:08.720
+Before looking back, say the rule in your own words. When would you use it?
+
+00:07:22.400 --> 00:07:35.680
+C  equals  2 pi r    A  equals   pi r squared . Radius r runs from center to edge. Diameter d spans twice that distance. Its width is half the rim and height is the radius. Multiply for area.
+
+00:07:39.880 --> 00:07:49.360
+For this final problem, justify your answer. Include a way to check it. Wheel radius 7. Find diameter, rim length and area.
+
+00:08:36.720 --> 00:08:39.880
+d  equals  2  times  7  equals  14
+
+00:08:43.040 --> 00:08:46.800
+C  equals   pi   times  14  equals  14 pi 
+
+00:08:49.960 --> 00:08:52.640
+A  equals   pi   times  7 squared 
+
+00:08:55.800 --> 00:08:57.920
+A  equals  49 pi 
+
+00:09:03.200 --> 00:09:11.760
+The rim measures about 43.98 units. The disk covers about 153.94 square units.
+

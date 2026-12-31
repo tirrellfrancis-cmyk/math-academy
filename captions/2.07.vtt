@@ -1,0 +1,137 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.360
+Our focus today is Sectors. Plan the part of a lawn reached by a turning sprinkler.
+
+00:00:07.440 --> 00:00:12.320
+How do length, area and volume differ? Take a moment to picture it.
+
+00:00:24.920 --> 00:00:30.560
+Count units along a path, squares across a surface, or cubes filling space.
+
+00:00:33.720 --> 00:00:37.200
+A sector is a slice between two radii and an arc.
+
+00:00:40.360 --> 00:00:44.120
+The central angle measures the turn at the center in degrees.
+
+00:00:47.280 --> 00:00:55.520
+Plan the part of a lawn reached by a turning sprinkler. Sprinkler radius 4. Turn 90°. Find watered area.
+
+00:01:00.760 --> 00:01:04.240
+A full turn measures 360 degrees.
+
+00:01:08.440 --> 00:01:12.720
+Equal turns sweep equal areas because the radius stays fixed.
+
+00:01:16.920 --> 00:01:20.240
+Multiply the whole disk by the share of a full turn.
+
+00:01:24.440 --> 00:01:31.840
+A  equals    theta   over  360 degrees    times   pi r squared . Trace the parts of the rule back to the picture.
+
+00:01:37.080 --> 00:01:44.360
+Watch how I decide where to begin. Sprinkler radius 4. Turn 90°. Find watered area.
+
+00:01:49.600 --> 00:01:53.040
+fraction  equals  90  over  360
+
+00:01:56.200 --> 00:02:00.480
+full area  equals  4 squared   times   pi   equals  16 pi 
+
+00:02:03.640 --> 00:02:07.920
+A  equals  90  times  16 pi   over  360
+
+00:02:11.080 --> 00:02:12.920
+A  equals  4 pi 
+
+00:02:18.160 --> 00:02:23.080
+This sector is one of 4 equal pieces. Combining them restores the disk.
+
+00:02:27.280 --> 00:02:36.800
+This time, we will share the work. What would you write first? Sprinkler radius 6. Turn 180°. Find watered area.
+
+00:02:54.640 --> 00:02:58.560
+fraction  equals  180  over  360
+
+00:03:01.720 --> 00:03:05.960
+Pause here. What changes next, and what stays the same?
+
+00:03:20.640 --> 00:03:25.000
+full area  equals  6 squared   times   pi   equals  36 pi 
+
+00:03:28.160 --> 00:03:33.040
+A  equals  180  times  36 pi   over  360
+
+00:03:36.200 --> 00:03:38.160
+A  equals  18 pi 
+
+00:03:43.400 --> 00:03:48.320
+This sector is one of 2 equal pieces. Combining them restores the disk.
+
+00:03:52.520 --> 00:03:56.080
+Is ninety degrees half a circle? What would you change?
+
+00:04:08.680 --> 00:04:12.000
+It is one quarter. Compare to a complete turn.
+
+00:04:16.200 --> 00:04:25.640
+Try this one independently. Write one operation on each line. Sprinkler radius 6. Turn 60°. Find watered area.
+
+00:05:01.320 --> 00:05:04.760
+fraction  equals  60  over  360
+
+00:05:07.920 --> 00:05:12.280
+full area  equals  6 squared   times   pi   equals  36 pi 
+
+00:05:15.440 --> 00:05:19.880
+A  equals  60  times  36 pi   over  360
+
+00:05:23.040 --> 00:05:24.880
+A  equals  6 pi 
+
+00:05:30.120 --> 00:05:35.080
+This sector is one of 6 equal pieces. Combining them restores the disk.
+
+00:05:39.280 --> 00:05:49.120
+Here is a fresh example. See if you can explain each step out loud. Sprinkler radius 8. Turn 45°. Find watered area.
+
+00:06:26.880 --> 00:06:30.560
+fraction  equals  45  over  360
+
+00:06:33.720 --> 00:06:38.160
+full area  equals  8 squared   times   pi   equals  64 pi 
+
+00:06:41.320 --> 00:06:46.080
+A  equals  45  times  64 pi   over  360
+
+00:06:49.240 --> 00:06:51.080
+A  equals  8 pi 
+
+00:06:56.320 --> 00:07:01.160
+This sector is one of 8 equal pieces. Combining them restores the disk.
+
+00:07:05.360 --> 00:07:10.120
+Before looking back, say the rule in your own words. When would you use it?
+
+00:07:23.760 --> 00:07:34.640
+A  equals    theta   over  360 degrees    times   pi r squared . A sector is a slice between two radii and an arc. Multiply the whole disk by the share of a full turn.
+
+00:07:38.840 --> 00:07:49.600
+For this final problem, justify your answer. Include a way to check it. Sprinkler radius 9. Turn 120°. Find watered area.
+
+00:08:36.800 --> 00:08:40.840
+fraction  equals  120  over  360
+
+00:08:44.000 --> 00:08:48.360
+full area  equals  9 squared   times   pi   equals  81 pi 
+
+00:08:51.520 --> 00:08:56.400
+A  equals  120  times  81 pi   over  360
+
+00:08:59.560 --> 00:09:01.800
+A  equals  27 pi 
+
+00:09:07.040 --> 00:09:11.880
+This sector is one of 3 equal pieces. Combining them restores the disk.
+

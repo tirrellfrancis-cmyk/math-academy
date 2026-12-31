@@ -1,0 +1,60 @@
+*{box-sizing:border-box}
+:root{--ink:#112d43;--muted:#405c6e;--sea:#006659;--pale:#e3f4ef;--accent:#ffce79;--paper:#f6f8f8;--line:#758993;--card:white;--link:#174c96;--deep:#102f44;--light:white;--soft:#d6e9ee;--rule:#d4dfe3}
+body{margin:0;font:1rem/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);overflow-wrap:anywhere}
+body.contrast{--muted:#111;--sea:#003c33;--ink:#000;--line:#141414;--paper:white;--link:#002989;--deep:#000;--soft:white;--rule:#333}
+body.space{line-height:1.9;letter-spacing:.04em;word-spacing:.13em}
+button,a,select,input{font:inherit;color:inherit;touch-action:manipulation}
+button,a{min-height:46px;display:inline-flex;align-items:center;justify-content:center;gap:.45em;cursor:pointer;font-weight:650}
+button,select,input:not([type=checkbox]),.btn{padding:.58em .9em;border-radius:.65rem;border:1px solid var(--line);background:var(--card);max-width:100%;min-height:48px}
+a{color:var(--link);text-underline-offset:4px}
+button:hover,.btn:hover{box-shadow:inset 0 0 0 2px var(--sea)}
+:focus-visible,.skip:focus{outline:4px solid #bd4400;outline-offset:3px;box-shadow:0 0 0 3px white}
+.skip{position:absolute;left:-200vw;top:12px;padding:8px;background:white;z-index:5}.skip:focus{left:12px}
+.wrap{width:min(1180px,92%);margin:auto}
+header{background:var(--card);border-bottom:1px solid var(--rule)}
+.bar,nav,.actions,.line{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem}
+.bar{justify-content:space-between;padding:.85rem 0}
+.brand{font-size:1.13rem;line-height:1.18;color:var(--ink);text-decoration:none}
+.brand b{display:block;color:var(--sea)}
+.mark{display:grid;place-items:center;font: bold 2.2rem Georgia;background:var(--sea);color:white;border-radius:15px;min-width:51px;height:51px}
+nav a{padding:.25rem .6rem;color:var(--ink);text-decoration:none}nav a:hover{text-decoration:underline}
+h1,h2,h3,p{margin:0 0 .75rem}h1,h2,h3{line-height:1.18;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(2rem,4vw,3.65rem)}h2{font-size:1.6rem}h3{font-size:1.2rem}
+main{padding:1.65rem 0}main:focus{outline:none}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;background:var(--deep);color:white;border-radius:1.45rem;padding:clamp(1.4rem,4vw,3.3rem);gap:1.25rem}
+.hero p{color:var(--soft);max-width:49ch;font-size:1.15rem;margin-bottom:1.35rem}
+.hero svg{width:100%;max-height:275px}
+.eyebrow{font-size:.84rem;font-weight:750;text-transform:uppercase;letter-spacing:.09em;color:var(--sea);margin-bottom:.65rem}
+.hero .eyebrow{color:#96ecd4}.hero .btn{background:var(--accent);color:#102f44;border:0}.hero a:not(.btn){color:white;padding:.4em}
+.btn{text-decoration:none}.primary,button[aria-pressed=true]{background:var(--sea);color:white;border-color:var(--sea)}
+.panel,details,.module,.lesson{background:var(--card);border:1px solid var(--rule);border-radius:1.1rem;padding:1.2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+.module,.lesson{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:.5rem;text-decoration:none;color:var(--ink);font-weight:400}
+.module:hover,.lesson:hover{border-color:var(--sea);box-shadow:0 3px 0 var(--sea)}
+.module svg{height:103px;width:100%;border-radius:.7rem;margin-bottom:.5rem}
+.module strong,.lesson strong{font-size:1.23rem;line-height:1.3}.module .tag,.lesson .tag{margin-top:auto}
+.tag{color:var(--sea);font-weight:700;font-size:.93rem}
+.small,footer,.lesson span:not(.tag),.module span:not(.tag){color:var(--muted)}
+.section{margin-top:2rem}.line{justify-content:space-between}.line h2{margin:0}
+.search{display:flex;align-items:end;flex-wrap:wrap;gap:.75rem;margin:1rem 0}.search label{flex:1 1 15rem}.search input,.search select{display:block;width:100%;margin-top:.3rem;font-weight:400}
+label,summary{font-weight:650}summary{cursor:pointer;min-height:46px;padding:.55em 0}
+details{margin:1rem 0;padding:.6rem 1rem}dialog{border-radius:1rem;border:2px solid var(--ink);width:min(95%,33rem);padding:1.3rem;color:var(--ink)}
+dialog::backdrop{background:#092239b0}dialog label{display:flex;align-items:center;gap:.5rem;min-height:48px}input[type=checkbox]{width:1.4rem;height:1.4rem;flex-shrink:0;accent-color:var(--sea)}
+footer{padding:1.4rem 0 3rem;border-top:1px solid var(--rule)}#notice{margin:.5rem}
+.player{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(17rem,1fr);gap:1.2rem;align-items:start}
+.player>*{min-width:0}video{display:block;width:100%;aspect-ratio:16/9;border-radius:1rem;background:var(--deep)}
+.actions{margin:.7rem 0}.actions>*{flex:1 1 auto}
+.actions select{flex:0 1 auto}
+#step{background:var(--pale);border-left:5px solid var(--sea);border-radius:.8rem;padding:1rem;margin-top:.9rem}
+#math{font-size:1.42rem;font-weight:700;font-variant-numeric:tabular-nums;white-space:pre-wrap;margin:.45rem 0}
+#cue{font-size:1.09rem}#phase{font-weight:750;color:var(--sea)}
+#chapters{width:100%;margin:.4rem 0 1rem}
+.trans{display:grid;gap:.5rem}.trans button{text-align:left;font-weight:400;justify-content:start;align-items:start;display:grid;grid-template-columns:3em 1fr}.trans b{color:var(--sea)}
+.trans strong{display:block;font-size:1.16rem}
+.focus .extras{display:none}.focus .player{display:block;max-width:900px;margin:auto}
+.quiz{max-width:47rem;margin:1rem auto}.quiz .answer{justify-content:flex-start;width:100%;margin:.32rem 0;font-size:1.2rem;font-weight:600}.feedback{margin-top:1rem;padding:.85rem;background:var(--pale);border-radius:.6rem}.feedback:empty{display:none}
+[hidden]{display:none!important}#results{margin-top:1rem}.crumb{margin-bottom:.65rem}.wide{width:100%}
+@media(max-width:900px){.player{display:block}.hero{grid-template-columns:1fr}.hero svg{display:none}.bar{gap:.4rem}.extras{margin-top:.8rem}}
+@media(max-width:540px){nav{gap:.4rem}nav a{padding:0 .25rem}main{padding:.8rem 0}.panel{padding:.9rem}.actions{gap:.4rem}.hero{padding:1.2rem}nav button{padding:.45em}.bar{padding:.5rem 0}}
+@media(forced-colors:active){button[aria-pressed=true]{outline:3px solid Highlight}}
+button[id^="quick"][aria-pressed=true]::after{content:" · On"} button[id^="quick"][aria-pressed=false]::after{content:" · Off"}

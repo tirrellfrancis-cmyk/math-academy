@@ -1,0 +1,152 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.520
+Our focus today is Functions and their values. Compare a ride pass with a fixed fee and a charge per ride.
+
+00:00:08.080 --> 00:00:12.280
+What does an equals sign promise? Take a moment to picture it.
+
+00:00:21.520 --> 00:00:26.120
+The two sides name the same value. You can check by substitution.
+
+00:00:28.440 --> 00:00:32.800
+An independent input x controls the dependent output f of x.
+
+00:00:35.120 --> 00:00:39.840
+Domain lists allowed inputs. Range lists outputs actually reached.
+
+00:00:42.160 --> 00:00:52.720
+Compare a ride pass with a fixed fee and a charge per ride. Cost f of x equals 2 times x plus 1. For 0, 1 or 2 rides, list outputs.
+
+00:00:56.560 --> 00:01:00.320
+A function gives exactly one output for each allowed input.
+
+00:01:03.400 --> 00:01:08.840
+Replace every x with the input. The resulting table pairs each input with a cost.
+
+00:01:11.920 --> 00:01:17.600
+Read each row as horizontal input and vertical output. Whole rides give separate points.
+
+00:01:20.680 --> 00:01:25.920
+f of x equals a times x plus b. Trace the parts of the rule back to the picture.
+
+00:01:29.760 --> 00:01:39.080
+Watch how I decide where to begin. Cost f of x equals 2 times x plus 1. For 0, 1 or 2 rides, list outputs.
+
+00:01:42.920 --> 00:01:48.200
+Start with no rides. f of 0 equals 2 times 0 plus 1 equals 1
+
+00:01:50.520 --> 00:01:55.560
+Pay the fee and one fare. f of 1 equals 2 times 1 plus 1 equals 3
+
+00:01:57.880 --> 00:02:04.880
+Multiply the fare by two before adding the fee. f of 2 equals 2 times 2 plus 1 equals 5
+
+00:02:07.200 --> 00:02:11.840
+List the allowed inputs. domain equals {0, 1, 2}
+
+00:02:14.160 --> 00:02:18.680
+Collect their outputs. range equals {1, 3, 5}
+
+00:02:22.520 --> 00:02:28.400
+Start at one dollar. Each step adds 2 dollars, so the third point has height 5.
+
+00:02:31.480 --> 00:02:42.360
+This time, we will share the work. What would you write first? Cost f of x equals 1 times x plus 2. For 0, 1 or 2 rides, list outputs.
+
+00:02:55.440 --> 00:03:00.640
+Start with no rides. f of 0 equals 1 times 0 plus 2 equals 2
+
+00:03:02.960 --> 00:03:07.160
+Pause here. What changes next, and what stays the same?
+
+00:03:17.960 --> 00:03:23.000
+Pay the fee and one fare. f of 1 equals 1 times 1 plus 2 equals 3
+
+00:03:25.320 --> 00:03:31.800
+Multiply the fare by two before adding the fee. f of 2 equals 1 times 2 plus 2 equals 4
+
+00:03:34.120 --> 00:03:38.760
+List the allowed inputs. domain equals {0, 1, 2}
+
+00:03:41.080 --> 00:03:45.520
+Collect their outputs. range equals {2, 3, 4}
+
+00:03:49.360 --> 00:03:55.120
+Start at 2 dollars. Each step adds one dollar, so the third point has height 4.
+
+00:03:58.200 --> 00:04:01.840
+Does f of two mean f times two? What would you change?
+
+00:04:11.080 --> 00:04:14.160
+It means evaluate the rule with two as the input.
+
+00:04:17.240 --> 00:04:28.560
+Try this one independently. Write one operation on each line. Cost f of x equals 2 times x plus 0. For 0, 1 or 2 rides, list outputs.
+
+00:04:54.760 --> 00:05:00.280
+Start with no rides. f of 0 equals 2 times 0 plus 0 equals 0
+
+00:05:02.600 --> 00:05:07.760
+Pay the fee and one fare. f of 1 equals 2 times 1 plus 0 equals 2
+
+00:05:10.080 --> 00:05:17.120
+Multiply the fare by two before adding the fee. f of 2 equals 2 times 2 plus 0 equals 4
+
+00:05:19.440 --> 00:05:24.080
+List the allowed inputs. domain equals {0, 1, 2}
+
+00:05:26.400 --> 00:05:30.840
+Collect their outputs. range equals {0, 2, 4}
+
+00:05:34.680 --> 00:05:40.760
+Start at 0 dollars. Each step adds 2 dollars, so the third point has height 4.
+
+00:05:43.840 --> 00:05:55.440
+Here is a fresh example. See if you can explain each step out loud. Cost f of x equals 1 times x plus 1. For 0, 1 or 2 rides, list outputs.
+
+00:06:23.160 --> 00:06:28.440
+Start with no rides. f of 0 equals 1 times 0 plus 1 equals 1
+
+00:06:30.760 --> 00:06:35.760
+Pay the fee and one fare. f of 1 equals 1 times 1 plus 1 equals 2
+
+00:06:38.080 --> 00:06:45.040
+Multiply the fare by two before adding the fee. f of 2 equals 1 times 2 plus 1 equals 3
+
+00:06:47.360 --> 00:06:52.000
+List the allowed inputs. domain equals {0, 1, 2}
+
+00:06:54.320 --> 00:06:58.760
+Collect their outputs. range equals {1, 2, 3}
+
+00:07:02.600 --> 00:07:08.280
+Start at one dollar. Each step adds one dollar, so the third point has height 3.
+
+00:07:11.360 --> 00:07:16.160
+Before looking back, say the rule in your own words. When would you use it?
+
+00:07:26.160 --> 00:07:38.040
+f of x equals a times x plus b. An independent input x controls the dependent output f of x. Read each row as horizontal input and vertical output. Whole rides give separate points.
+
+00:07:41.120 --> 00:07:53.200
+For this final problem, justify your answer. Include a way to check it. Cost f of x equals 1 times x plus 3. For 0, 1 or 2 rides, list outputs.
+
+00:08:27.840 --> 00:08:33.080
+Start with no rides. f of 0 equals 1 times 0 plus 3 equals 3
+
+00:08:35.400 --> 00:08:40.360
+Pay the fee and one fare. f of 1 equals 1 times 1 plus 3 equals 4
+
+00:08:42.680 --> 00:08:49.600
+Multiply the fare by two before adding the fee. f of 2 equals 1 times 2 plus 3 equals 5
+
+00:08:51.920 --> 00:08:56.560
+List the allowed inputs. domain equals {0, 1, 2}
+
+00:08:58.880 --> 00:09:03.400
+Collect their outputs. range equals {3, 4, 5}
+
+00:09:07.240 --> 00:09:13.080
+Start at 3 dollars. Each step adds one dollar, so the third point has height 5.
+
